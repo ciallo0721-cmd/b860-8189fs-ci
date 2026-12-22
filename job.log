@@ -1,0 +1,1598 @@
+﻿2026-12-22T14:02:56.4119836Z Current runner version: '2.338.2'
+2026-12-22T14:02:56.4138008Z ##[group]Runner Image Provisioner
+2026-12-22T14:02:56.4138703Z Hosted Compute Agent
+2026-12-22T14:02:56.4139105Z Version: 20261207.648
+2026-12-22T14:02:56.4139524Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-22T14:02:56.4140105Z Build Date: 2026-12-07T12:11:09Z
+2026-12-22T14:02:56.4140571Z Worker ID: {0d125ee8-86dc-42de-8472-3124a2b6811e}
+2026-12-22T14:02:56.4141076Z Region: centralus
+2026-12-22T14:02:56.4141496Z Cloud: Azure
+2026-12-22T14:02:56.4141874Z ##[endgroup]
+2026-12-22T14:02:56.4143254Z ##[group]Operating System
+2026-12-22T14:02:56.4143693Z Ubuntu
+2026-12-22T14:02:56.4144086Z 26.04.1
+2026-12-22T14:02:56.4144448Z LTS
+2026-12-22T14:02:56.4144872Z ##[endgroup]
+2026-12-22T14:02:56.4145268Z ##[group]Runner Image
+2026-12-22T14:02:56.4145670Z Image: ubuntu-26.04
+2026-12-22T14:02:56.4146065Z Version: 20261214.36.1
+2026-12-22T14:02:56.4146961Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-22T14:02:56.4148009Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-22T14:02:56.4148662Z ##[endgroup]
+2026-12-22T14:02:56.4149476Z ##[group]GITHUB_TOKEN Permissions
+2026-12-22T14:02:56.4151291Z Contents: write
+2026-12-22T14:02:56.4151966Z Metadata: read
+2026-12-22T14:02:56.4152646Z ##[endgroup]
+2026-12-22T14:02:56.4154243Z Secret source: Actions
+2026-12-22T14:02:56.4154875Z Cache mode: write
+2026-12-22T14:02:56.4155405Z Prepare workflow directory
+2026-12-22T14:02:56.4427310Z Prepare all required actions
+2026-12-22T14:02:56.4478199Z Getting action download info
+2026-12-22T14:02:56.7859118Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-22T14:02:56.8696997Z Download action repository 'softprops/action-gh-release@v2' (SHA:3bb12739c298aeb8a4eeaf626c5b8d85266b0e65)
+2026-12-22T14:02:57.0987432Z Complete job name: build
+2026-12-22T14:02:57.1576224Z ##[group]Run actions/checkout@v4
+2026-12-22T14:02:57.1576875Z with:
+2026-12-22T14:02:57.1577257Z   repository: ciallo0721-cmd/b860-8189fs-ci
+2026-12-22T14:02:57.1579902Z   token: ***
+2026-12-22T14:02:57.1580284Z   ssh-strict: true
+2026-12-22T14:02:57.1580641Z   ssh-user: git
+2026-12-22T14:02:57.1581023Z   persist-credentials: true
+2026-12-22T14:02:57.1581415Z   clean: true
+2026-12-22T14:02:57.1581812Z   sparse-checkout-cone-mode: true
+2026-12-22T14:02:57.1582434Z   fetch-depth: 1
+2026-12-22T14:02:57.1582782Z   fetch-tags: false
+2026-12-22T14:02:57.1583167Z   show-progress: true
+2026-12-22T14:02:57.1583535Z   lfs: false
+2026-12-22T14:02:57.1583929Z   submodules: false
+2026-12-22T14:02:57.1584339Z   set-safe-directory: true
+2026-12-22T14:02:57.1584733Z   allow-unsafe-pr-checkout: false
+2026-12-22T14:02:57.1585326Z ##[endgroup]
+2026-12-22T14:02:57.2341130Z Syncing repository: ciallo0721-cmd/b860-8189fs-ci
+2026-12-22T14:02:57.2343441Z ##[group]Getting Git version info
+2026-12-22T14:02:57.2344422Z Working directory is '/home/runner/work/b860-8189fs-ci/b860-8189fs-ci'
+2026-12-22T14:02:57.2345607Z [command]/usr/bin/git version
+2026-12-22T14:02:57.2356116Z git version 2.56.1
+2026-12-22T14:02:57.2372622Z ##[endgroup]
+2026-12-22T14:02:57.2384563Z Temporarily overriding HOME='/home/runner/work/_temp/23e39e8e-70cb-4f0c-8e13-e96854ed58ff' before making global git config changes
+2026-12-22T14:02:57.2386078Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-22T14:02:57.2389014Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/b860-8189fs-ci/b860-8189fs-ci
+2026-12-22T14:02:57.2447939Z Deleting the contents of '/home/runner/work/b860-8189fs-ci/b860-8189fs-ci'
+2026-12-22T14:02:57.2449484Z ##[group]Initializing the repository
+2026-12-22T14:02:57.2456447Z [command]/usr/bin/git init /home/runner/work/b860-8189fs-ci/b860-8189fs-ci
+2026-12-22T14:02:57.2563372Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-22T14:02:57.2564237Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-22T14:02:57.2565198Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-22T14:02:57.2565764Z hint: call:
+2026-12-22T14:02:57.2566442Z hint:
+2026-12-22T14:02:57.2566954Z hint: 	git config --global init.defaultBranch <name>
+2026-12-22T14:02:57.2567445Z hint:
+2026-12-22T14:02:57.2567997Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-22T14:02:57.2568753Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-22T14:02:57.2569339Z hint:
+2026-12-22T14:02:57.2569745Z hint: 	git branch -m <name>
+2026-12-22T14:02:57.2570299Z hint:
+2026-12-22T14:02:57.2570923Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-22T14:02:57.2572356Z Initialized empty Git repository in /home/runner/work/b860-8189fs-ci/b860-8189fs-ci/.git/
+2026-12-22T14:02:57.2586713Z [command]/usr/bin/git remote add origin https://github.com/ciallo0721-cmd/b860-8189fs-ci
+2026-12-22T14:02:57.2640814Z ##[endgroup]
+2026-12-22T14:02:57.2641955Z ##[group]Disabling automatic garbage collection
+2026-12-22T14:02:57.2649929Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-22T14:02:57.2691708Z ##[endgroup]
+2026-12-22T14:02:57.2692630Z ##[group]Setting up auth
+2026-12-22T14:02:57.2693518Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-22T14:02:57.2710063Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-22T14:02:57.3066694Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-22T14:02:57.3088340Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-22T14:02:57.3252772Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-22T14:02:57.3274653Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-22T14:02:57.3442566Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-22T14:02:57.3473239Z ##[endgroup]
+2026-12-22T14:02:57.3474346Z ##[group]Fetching the repository
+2026-12-22T14:02:57.3479728Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +717a3a37d52f000f15e950fcefded3efa041c294:refs/remotes/origin/main
+2026-12-22T14:02:57.7014066Z From https://github.com/ciallo0721-cmd/b860-8189fs-ci
+2026-12-22T14:02:57.7015151Z  * [new ref]         717a3a37d52f000f15e950fcefded3efa041c294 -> origin/main
+2026-12-22T14:02:57.7019744Z ##[endgroup]
+2026-12-22T14:02:57.7020572Z ##[group]Determining the checkout info
+2026-12-22T14:02:57.7021622Z ##[endgroup]
+2026-12-22T14:02:57.7027163Z [command]/usr/bin/git sparse-checkout disable
+2026-12-22T14:02:57.7075223Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-22T14:02:57.7102796Z ##[group]Checking out the ref
+2026-12-22T14:02:57.7103797Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-22T14:02:57.7158202Z Switched to a new branch 'main'
+2026-12-22T14:02:57.7161098Z branch 'main' set up to track 'origin/main'.
+2026-12-22T14:02:57.7165429Z ##[endgroup]
+2026-12-22T14:02:57.7197661Z [command]/usr/bin/git log -1 --format=%H
+2026-12-22T14:02:57.7215065Z 717a3a37d52f000f15e950fcefded3efa041c294
+2026-12-22T14:02:57.7390602Z ##[group]Run sudo apt-get update
+2026-12-22T14:02:57.7391180Z [36;1msudo apt-get update[0m
+2026-12-22T14:02:57.7391877Z [36;1msudo apt-get install -y gcc-aarch64-linux-gnu bc flex bison libssl-dev dwarves cpio kmod[0m
+2026-12-22T14:02:57.7417163Z shell: /usr/bin/bash -e {0}
+2026-12-22T14:02:57.7417606Z ##[endgroup]
+2026-12-22T14:02:57.7983955Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-22T14:02:57.8313125Z Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+2026-12-22T14:02:57.8378247Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+2026-12-22T14:02:57.8394517Z Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+2026-12-22T14:02:57.8413537Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+2026-12-22T14:02:57.8470278Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+2026-12-22T14:02:57.8603442Z Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [230 kB]
+2026-12-22T14:02:57.8734046Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [1090 kB]
+2026-12-22T14:02:57.8774541Z Get:16 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [243 kB]
+2026-12-22T14:02:57.8793726Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [238 kB]
+2026-12-22T14:02:57.8833245Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [818 kB]
+2026-12-22T14:02:57.8853496Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [186 kB]
+2026-12-22T14:02:57.8864780Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [790 kB]
+2026-12-22T14:02:57.8904559Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [167 kB]
+2026-12-22T14:02:57.8909606Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse amd64v3 Packages [34.5 kB]
+2026-12-22T14:02:57.8914201Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/multiverse Translation-en [6780 B]
+2026-12-22T14:02:57.8918873Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [864 kB]
+2026-12-22T14:02:57.8950439Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [189 kB]
+2026-12-22T14:02:57.9372720Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [628 kB]
+2026-12-22T14:02:57.9396508Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [127 kB]
+2026-12-22T14:02:57.9402969Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [144 kB]
+2026-12-22T14:02:57.9410735Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse amd64v3 Packages [44.6 kB]
+2026-12-22T14:02:57.9415303Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-security/multiverse Translation-en [8320 B]
+2026-12-22T14:03:00.3724995Z Fetched 6224 kB in 0s (15.5 MB/s)
+2026-12-22T14:03:00.9683701Z Reading package lists...
+2026-12-22T14:03:00.9942156Z Reading package lists...
+2026-12-22T14:03:01.1154532Z Building dependency tree...
+2026-12-22T14:03:01.1162821Z Reading state information...
+2026-12-22T14:03:01.1452756Z bc is already the newest version (1.07.1-4build1).
+2026-12-22T14:03:01.1453269Z bc set to manually installed.
+2026-12-22T14:03:01.1453720Z flex is already the newest version (2.6.4-8.2build2).
+2026-12-22T14:03:01.1454253Z bison is already the newest version (2:3.8.2+dfsg-1ubuntu0.26.04.1).
+2026-12-22T14:03:01.1454891Z libssl-dev is already the newest version (3.5.5-1ubuntu3.8).
+2026-12-22T14:03:01.1455571Z cpio is already the newest version (2.15+dfsg-2.1ubuntu0.1).
+2026-12-22T14:03:01.1456031Z cpio set to manually installed.
+2026-12-22T14:03:01.1456500Z kmod is already the newest version (34.2-2ubuntu2).
+2026-12-22T14:03:01.1457541Z kmod set to manually installed.
+2026-12-22T14:03:01.2042824Z Solving dependencies...
+2026-12-22T14:03:01.2879731Z The following additional packages will be installed:
+2026-12-22T14:03:01.2881080Z   binutils binutils-aarch64-linux-gnu binutils-common
+2026-12-22T14:03:01.2881823Z   binutils-x86-64-linux-gnu cpp-15-aarch64-linux-gnu cpp-aarch64-linux-gnu
+2026-12-22T14:03:01.2883864Z   gcc-15-aarch64-linux-gnu gcc-15-aarch64-linux-gnu-base gcc-15-cross-base
+2026-12-22T14:03:01.2884608Z   gcc-16-cross-base libasan8-arm64-cross libatomic1-arm64-cross libbinutils
+2026-12-22T14:03:01.2885218Z   libc6-arm64-cross libc6-dev-arm64-cross libctf-nobfd0 libctf0 libdwarves1
+2026-12-22T14:03:01.2885905Z   libgcc-15-dev-arm64-cross libgcc-s1-arm64-cross libgomp1-arm64-cross
+2026-12-22T14:03:01.2886550Z   libgprofng0 libhwasan0-arm64-cross libitm1-arm64-cross liblsan0-arm64-cross
+2026-12-22T14:03:01.2887265Z   libsframe3 libstdc++6-arm64-cross libtsan2-arm64-cross libubsan1-arm64-cross
+2026-12-22T14:03:01.2891143Z   linux-libc-dev-arm64-cross pahole
+2026-12-22T14:03:01.2899464Z Suggested packages:
+2026-12-22T14:03:01.2900176Z   binutils-doc gcc-15-locales cpp-15-doc cpp-doc gcc-15-doc manpages-dev
+2026-12-22T14:03:01.2900777Z   gdb-aarch64-linux-gnu gcc-doc
+2026-12-22T14:03:01.3136030Z The following NEW packages will be installed:
+2026-12-22T14:03:01.3137506Z   binutils-aarch64-linux-gnu cpp-15-aarch64-linux-gnu cpp-aarch64-linux-gnu
+2026-12-22T14:03:01.3138385Z   dwarves gcc-15-aarch64-linux-gnu gcc-15-aarch64-linux-gnu-base
+2026-12-22T14:03:01.3139100Z   gcc-15-cross-base gcc-16-cross-base gcc-aarch64-linux-gnu
+2026-12-22T14:03:01.3139686Z   libasan8-arm64-cross libatomic1-arm64-cross libc6-arm64-cross
+2026-12-22T14:03:01.3140336Z   libc6-dev-arm64-cross libdwarves1 libgcc-15-dev-arm64-cross
+2026-12-22T14:03:01.3140948Z   libgcc-s1-arm64-cross libgomp1-arm64-cross libhwasan0-arm64-cross
+2026-12-22T14:03:01.3142161Z   libitm1-arm64-cross liblsan0-arm64-cross libstdc++6-arm64-cross
+2026-12-22T14:03:01.3144330Z   libtsan2-arm64-cross libubsan1-arm64-cross linux-libc-dev-arm64-cross pahole
+2026-12-22T14:03:01.3147662Z The following packages will be upgraded:
+2026-12-22T14:03:01.3149283Z   binutils binutils-common binutils-x86-64-linux-gnu libbinutils libctf-nobfd0
+2026-12-22T14:03:01.3154978Z   libctf0 libgprofng0 libsframe3
+2026-12-22T14:03:01.3307048Z 8 upgraded, 25 newly installed, 0 to remove and 89 not upgraded.
+2026-12-22T14:03:01.3307812Z Need to get 55.6 MB of archives.
+2026-12-22T14:03:01.3308252Z After this operation, 194 MB of additional disk space will be used.
+2026-12-22T14:03:01.3308749Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-22T14:03:01.3499955Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgprofng0 amd64 2.46-3ubuntu2.2 [917 kB]
+2026-12-22T14:03:01.3817898Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libctf0 amd64 2.46-3ubuntu2.2 [104 kB]
+2026-12-22T14:03:01.3864244Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libctf-nobfd0 amd64 2.46-3ubuntu2.2 [107 kB]
+2026-12-22T14:03:01.3915537Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 binutils-x86-64-linux-gnu amd64 2.46-3ubuntu2.2 [1156 kB]
+2026-12-22T14:03:01.4340841Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libbinutils amd64 2.46-3ubuntu2.2 [607 kB]
+2026-12-22T14:03:01.4608738Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 binutils amd64 2.46-3ubuntu2.2 [225 kB]
+2026-12-22T14:03:01.4698160Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 binutils-common amd64 2.46-3ubuntu2.2 [222 kB]
+2026-12-22T14:03:01.4798527Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libsframe3 amd64 2.46-3ubuntu2.2 [21.8 kB]
+2026-12-22T14:03:01.4815178Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gcc-15-aarch64-linux-gnu-base amd64 15.2.0-16ubuntu1cross1 [39.3 kB]
+2026-12-22T14:03:01.4843698Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cpp-15-aarch64-linux-gnu amd64 15.2.0-16ubuntu1cross1 [13.4 MB]
+2026-12-22T14:03:01.9641662Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 cpp-aarch64-linux-gnu amd64 4:15.2.0-5ubuntu1 [5856 B]
+2026-12-22T14:03:01.9654445Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 binutils-aarch64-linux-gnu amd64 2.46-3ubuntu2.2 [1862 kB]
+2026-12-22T14:03:02.0418929Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gcc-15-cross-base all 15.2.0-16ubuntu1cross1 [34.4 kB]
+2026-12-22T14:03:02.0468115Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 gcc-16-cross-base all 16-20260322-1ubuntu1.1cross1 [34.0 kB]
+2026-12-22T14:03:02.0479945Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libc6-arm64-cross all 2.43-2ubuntu2cross1 [1399 kB]
+2026-12-22T14:03:02.1036897Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgcc-s1-arm64-cross all 16-20260322-1ubuntu1.1cross1 [61.1 kB]
+2026-12-22T14:03:02.1067133Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libgomp1-arm64-cross all 16-20260322-1ubuntu1.1cross1 [119 kB]
+2026-12-22T14:03:02.1566371Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libitm1-arm64-cross all 16-20260322-1ubuntu1.1cross1 [31.0 kB]
+2026-12-22T14:03:02.1591588Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libatomic1-arm64-cross all 16-20260322-1ubuntu1.1cross1 [11.6 kB]
+2026-12-22T14:03:02.1611074Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasan8-arm64-cross all 16-20260322-1ubuntu1.1cross1 [543 kB]
+2026-12-22T14:03:02.1870127Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 liblsan0-arm64-cross all 16-20260322-1ubuntu1.1cross1 [251 kB]
+2026-12-22T14:03:02.1994911Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libtsan2-arm64-cross all 16-20260322-1ubuntu1.1cross1 [518 kB]
+2026-12-22T14:03:02.2254772Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libstdc++6-arm64-cross all 16-20260322-1ubuntu1.1cross1 [699 kB]
+2026-12-22T14:03:02.2577379Z Get:25 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libubsan1-arm64-cross all 16-20260322-1ubuntu1.1cross1 [230 kB]
+2026-12-22T14:03:02.2692469Z Get:26 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libhwasan0-arm64-cross all 16-20260322-1ubuntu1.1cross1 [318 kB]
+2026-12-22T14:03:02.2924382Z Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libgcc-15-dev-arm64-cross all 15.2.0-16ubuntu1cross1 [2742 kB]
+2026-12-22T14:03:02.4021844Z Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gcc-15-aarch64-linux-gnu amd64 15.2.0-16ubuntu1cross1 [26.3 MB]
+2026-12-22T14:03:04.2945775Z Get:29 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 gcc-aarch64-linux-gnu amd64 4:15.2.0-5ubuntu1 [1222 B]
+2026-12-22T14:03:04.2962749Z Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libdwarves1 amd64 1.31-2ubuntu1 [93.2 kB]
+2026-12-22T14:03:04.3066780Z Get:31 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 pahole amd64 1.31-2ubuntu1 [111 kB]
+2026-12-22T14:03:04.3175749Z Get:32 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 dwarves all 1.31-2ubuntu1 [2152 B]
+2026-12-22T14:03:04.3185898Z Get:33 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 linux-libc-dev-arm64-cross all 7.0.0-13.13cross1 [1516 kB]
+2026-12-22T14:03:04.4128020Z Get:34 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libc6-dev-arm64-cross all 2.43-2ubuntu2cross1 [1861 kB]
+2026-12-22T14:03:04.8140591Z Fetched 55.6 MB in 3s (17.3 MB/s)
+2026-12-22T14:03:04.8603500Z (Reading database ... 
+2026-12-22T14:03:04.8604137Z (Reading database ... 5%
+2026-12-22T14:03:04.8604503Z (Reading database ... 10%
+2026-12-22T14:03:04.8604808Z (Reading database ... 15%
+2026-12-22T14:03:04.8605112Z (Reading database ... 20%
+2026-12-22T14:03:04.8606315Z (Reading database ... 25%
+2026-12-22T14:03:04.8606740Z (Reading database ... 30%
+2026-12-22T14:03:04.8607037Z (Reading database ... 35%
+2026-12-22T14:03:04.8607304Z (Reading database ... 40%
+2026-12-22T14:03:04.8607629Z (Reading database ... 45%
+2026-12-22T14:03:04.8607945Z (Reading database ... 50%
+2026-12-22T14:03:04.9220495Z (Reading database ... 55%
+2026-12-22T14:03:05.0359430Z (Reading database ... 60%
+2026-12-22T14:03:05.0661683Z (Reading database ... 65%
+2026-12-22T14:03:05.0955757Z (Reading database ... 70%
+2026-12-22T14:03:05.1251706Z (Reading database ... 75%
+2026-12-22T14:03:05.2249342Z (Reading database ... 80%
+2026-12-22T14:03:05.4254181Z (Reading database ... 85%
+2026-12-22T14:03:05.5723922Z (Reading database ... 90%
+2026-12-22T14:03:05.7799324Z (Reading database ... 95%
+2026-12-22T14:03:05.7799767Z (Reading database ... 100%
+2026-12-22T14:03:05.7800538Z (Reading database ... 214874 files and directories currently installed.)
+2026-12-22T14:03:05.7844052Z Preparing to unpack .../00-libgprofng0_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:05.7902216Z Unpacking libgprofng0:amd64 (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:05.8450879Z Preparing to unpack .../01-libctf0_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:05.8481993Z Unpacking libctf0:amd64 (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:05.8790098Z Preparing to unpack .../02-libctf-nobfd0_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:05.8821443Z Unpacking libctf-nobfd0:amd64 (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:05.9151961Z Preparing to unpack .../03-binutils-x86-64-linux-gnu_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:05.9178905Z Unpacking binutils-x86-64-linux-gnu (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:06.0556120Z Preparing to unpack .../04-libbinutils_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:06.0583031Z Unpacking libbinutils:amd64 (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:06.1000717Z Preparing to unpack .../05-binutils_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:06.1039145Z Unpacking binutils (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:06.1589769Z Preparing to unpack .../06-binutils-common_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:06.1614384Z Unpacking binutils-common:amd64 (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:06.2015738Z Preparing to unpack .../07-libsframe3_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:06.2044671Z Unpacking libsframe3:amd64 (2.46-3ubuntu2.2) over (2.46-3ubuntu2.1) ...
+2026-12-22T14:03:06.2224269Z Selecting previously unselected package gcc-15-aarch64-linux-gnu-base:amd64.
+2026-12-22T14:03:06.2328089Z Preparing to unpack .../08-gcc-15-aarch64-linux-gnu-base_15.2.0-16ubuntu1cross1_amd64v3.deb ...
+2026-12-22T14:03:06.2336679Z Unpacking gcc-15-aarch64-linux-gnu-base:amd64 (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:06.2500981Z Selecting previously unselected package cpp-15-aarch64-linux-gnu.
+2026-12-22T14:03:06.2597226Z Preparing to unpack .../09-cpp-15-aarch64-linux-gnu_15.2.0-16ubuntu1cross1_amd64v3.deb ...
+2026-12-22T14:03:06.2621962Z Unpacking cpp-15-aarch64-linux-gnu (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:06.5934347Z Selecting previously unselected package cpp-aarch64-linux-gnu.
+2026-12-22T14:03:06.6041593Z Preparing to unpack .../10-cpp-aarch64-linux-gnu_4%3a15.2.0-5ubuntu1_amd64v3.deb ...
+2026-12-22T14:03:06.6051483Z Unpacking cpp-aarch64-linux-gnu (4:15.2.0-5ubuntu1) ...
+2026-12-22T14:03:06.6202929Z Selecting previously unselected package binutils-aarch64-linux-gnu.
+2026-12-22T14:03:06.6306038Z Preparing to unpack .../11-binutils-aarch64-linux-gnu_2.46-3ubuntu2.2_amd64v3.deb ...
+2026-12-22T14:03:06.6316479Z Unpacking binutils-aarch64-linux-gnu (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:06.7418208Z Selecting previously unselected package gcc-15-cross-base.
+2026-12-22T14:03:06.7525409Z Preparing to unpack .../12-gcc-15-cross-base_15.2.0-16ubuntu1cross1_all.deb ...
+2026-12-22T14:03:06.7534482Z Unpacking gcc-15-cross-base (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:06.7683903Z Selecting previously unselected package gcc-16-cross-base.
+2026-12-22T14:03:06.7785839Z Preparing to unpack .../13-gcc-16-cross-base_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:06.7793453Z Unpacking gcc-16-cross-base (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:06.7947502Z Selecting previously unselected package libc6-arm64-cross.
+2026-12-22T14:03:06.8042267Z Preparing to unpack .../14-libc6-arm64-cross_2.43-2ubuntu2cross1_all.deb ...
+2026-12-22T14:03:06.8114275Z Unpacking libc6-arm64-cross (2.43-2ubuntu2cross1) ...
+2026-12-22T14:03:06.8535852Z Selecting previously unselected package libgcc-s1-arm64-cross.
+2026-12-22T14:03:06.8632186Z Preparing to unpack .../15-libgcc-s1-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:06.8641699Z Unpacking libgcc-s1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:06.8804399Z Selecting previously unselected package libgomp1-arm64-cross.
+2026-12-22T14:03:06.8899433Z Preparing to unpack .../16-libgomp1-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:06.8909025Z Unpacking libgomp1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:06.9078649Z Selecting previously unselected package libitm1-arm64-cross.
+2026-12-22T14:03:06.9174822Z Preparing to unpack .../17-libitm1-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:06.9181974Z Unpacking libitm1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:06.9337968Z Selecting previously unselected package libatomic1-arm64-cross.
+2026-12-22T14:03:06.9430789Z Preparing to unpack .../18-libatomic1-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:06.9439896Z Unpacking libatomic1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:06.9588345Z Selecting previously unselected package libasan8-arm64-cross.
+2026-12-22T14:03:06.9679845Z Preparing to unpack .../19-libasan8-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:06.9688769Z Unpacking libasan8-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:06.9958253Z Selecting previously unselected package liblsan0-arm64-cross.
+2026-12-22T14:03:07.0051257Z Preparing to unpack .../20-liblsan0-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:07.0061015Z Unpacking liblsan0-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:07.0251799Z Selecting previously unselected package libtsan2-arm64-cross.
+2026-12-22T14:03:07.0345806Z Preparing to unpack .../21-libtsan2-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:07.0355688Z Unpacking libtsan2-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:07.0670202Z Selecting previously unselected package libstdc++6-arm64-cross.
+2026-12-22T14:03:07.0765364Z Preparing to unpack .../22-libstdc++6-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:07.0776542Z Unpacking libstdc++6-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:07.1061070Z Selecting previously unselected package libubsan1-arm64-cross.
+2026-12-22T14:03:07.1158699Z Preparing to unpack .../23-libubsan1-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:07.1167797Z Unpacking libubsan1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:07.1361802Z Selecting previously unselected package libhwasan0-arm64-cross.
+2026-12-22T14:03:07.1453055Z Preparing to unpack .../24-libhwasan0-arm64-cross_16-20260322-1ubuntu1.1cross1_all.deb ...
+2026-12-22T14:03:07.1462431Z Unpacking libhwasan0-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:07.1649938Z Selecting previously unselected package libgcc-15-dev-arm64-cross.
+2026-12-22T14:03:07.1744851Z Preparing to unpack .../25-libgcc-15-dev-arm64-cross_15.2.0-16ubuntu1cross1_all.deb ...
+2026-12-22T14:03:07.1753843Z Unpacking libgcc-15-dev-arm64-cross (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:07.3381033Z Selecting previously unselected package gcc-15-aarch64-linux-gnu.
+2026-12-22T14:03:07.3488780Z Preparing to unpack .../26-gcc-15-aarch64-linux-gnu_15.2.0-16ubuntu1cross1_amd64v3.deb ...
+2026-12-22T14:03:07.3515717Z Unpacking gcc-15-aarch64-linux-gnu (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:07.9043508Z Selecting previously unselected package gcc-aarch64-linux-gnu.
+2026-12-22T14:03:07.9149354Z Preparing to unpack .../27-gcc-aarch64-linux-gnu_4%3a15.2.0-5ubuntu1_amd64v3.deb ...
+2026-12-22T14:03:07.9160133Z Unpacking gcc-aarch64-linux-gnu (4:15.2.0-5ubuntu1) ...
+2026-12-22T14:03:07.9324918Z Selecting previously unselected package libdwarves1:amd64.
+2026-12-22T14:03:07.9429188Z Preparing to unpack .../28-libdwarves1_1.31-2ubuntu1_amd64v3.deb ...
+2026-12-22T14:03:07.9438095Z Unpacking libdwarves1:amd64 (1.31-2ubuntu1) ...
+2026-12-22T14:03:07.9589641Z Selecting previously unselected package pahole.
+2026-12-22T14:03:07.9683866Z Preparing to unpack .../29-pahole_1.31-2ubuntu1_amd64v3.deb ...
+2026-12-22T14:03:07.9692137Z Unpacking pahole (1.31-2ubuntu1) ...
+2026-12-22T14:03:07.9841464Z Selecting previously unselected package dwarves.
+2026-12-22T14:03:07.9930913Z Preparing to unpack .../30-dwarves_1.31-2ubuntu1_all.deb ...
+2026-12-22T14:03:07.9939329Z Unpacking dwarves (1.31-2ubuntu1) ...
+2026-12-22T14:03:08.0073449Z Selecting previously unselected package linux-libc-dev-arm64-cross.
+2026-12-22T14:03:08.0162543Z Preparing to unpack .../31-linux-libc-dev-arm64-cross_7.0.0-13.13cross1_all.deb ...
+2026-12-22T14:03:08.0170380Z Unpacking linux-libc-dev-arm64-cross (7.0.0-13.13cross1) ...
+2026-12-22T14:03:08.1517454Z Selecting previously unselected package libc6-dev-arm64-cross.
+2026-12-22T14:03:08.1624870Z Preparing to unpack .../32-libc6-dev-arm64-cross_2.43-2ubuntu2cross1_all.deb ...
+2026-12-22T14:03:08.1634964Z Unpacking libc6-dev-arm64-cross (2.43-2ubuntu2cross1) ...
+2026-12-22T14:03:08.2983973Z Setting up libdwarves1:amd64 (1.31-2ubuntu1) ...
+2026-12-22T14:03:08.3018943Z Setting up gcc-15-aarch64-linux-gnu-base:amd64 (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:08.3046917Z Setting up binutils-common:amd64 (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.3079650Z Setting up libsframe3:amd64 (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.3106254Z Setting up libctf-nobfd0:amd64 (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.3141472Z Setting up binutils-aarch64-linux-gnu (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.3168644Z Setting up gcc-16-cross-base (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.3198427Z Setting up libc6-arm64-cross (2.43-2ubuntu2cross1) ...
+2026-12-22T14:03:08.3238101Z Setting up libitm1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.3263604Z Setting up pahole (1.31-2ubuntu1) ...
+2026-12-22T14:03:08.3288842Z Setting up linux-libc-dev-arm64-cross (7.0.0-13.13cross1) ...
+2026-12-22T14:03:08.3317558Z Setting up libbinutils:amd64 (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.3346807Z Setting up gcc-15-cross-base (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:08.3379703Z Setting up libgcc-s1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.3409834Z Setting up libctf0:amd64 (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.3443766Z Setting up libatomic1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.3468333Z Setting up liblsan0-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.3504212Z Setting up cpp-15-aarch64-linux-gnu (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:08.3530520Z Setting up libgomp1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.4210218Z Setting up libhwasan0-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.4410542Z Setting up libc6-dev-arm64-cross (2.43-2ubuntu2cross1) ...
+2026-12-22T14:03:08.4445634Z Setting up libstdc++6-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.4478537Z Setting up cpp-aarch64-linux-gnu (4:15.2.0-5ubuntu1) ...
+2026-12-22T14:03:08.4521903Z Setting up libgprofng0:amd64 (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.4553621Z Setting up dwarves (1.31-2ubuntu1) ...
+2026-12-22T14:03:08.4587679Z Setting up libasan8-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.4614413Z Setting up libtsan2-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.4641678Z Setting up binutils-x86-64-linux-gnu (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.4670311Z Setting up libubsan1-arm64-cross (16-20260322-1ubuntu1.1cross1) ...
+2026-12-22T14:03:08.4695786Z Setting up binutils (2.46-3ubuntu2.2) ...
+2026-12-22T14:03:08.4743007Z Setting up libgcc-15-dev-arm64-cross (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:08.4771518Z Setting up gcc-15-aarch64-linux-gnu (15.2.0-16ubuntu1cross1) ...
+2026-12-22T14:03:08.4799053Z Setting up gcc-aarch64-linux-gnu (4:15.2.0-5ubuntu1) ...
+2026-12-22T14:03:08.4833400Z Processing triggers for man-db (2.13.1-1build1) ...
+2026-12-22T14:03:08.4858626Z Not building database; man-db/auto-update is not 'true'.
+2026-12-22T14:03:08.4875284Z Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
+2026-12-22T14:03:09.1303733Z 
+2026-12-22T14:03:09.1304411Z Running kernel seems to be up-to-date.
+2026-12-22T14:03:09.1304618Z 
+2026-12-22T14:03:09.1304752Z Restarting services...
+2026-12-22T14:03:09.1363200Z 
+2026-12-22T14:03:09.1363789Z Service restarts being deferred:
+2026-12-22T14:03:09.1366494Z  systemctl restart hosted-compute-agent.service
+2026-12-22T14:03:09.1367132Z 
+2026-12-22T14:03:09.1367320Z No containers need to be restarted.
+2026-12-22T14:03:09.1367474Z 
+2026-12-22T14:03:09.1367598Z No user sessions are running outdated binaries.
+2026-12-22T14:03:09.1367778Z 
+2026-12-22T14:03:09.1367984Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-22T14:03:09.8757604Z ##[group]Run git clone --depth 1 https://github.com/unifreq/linux-6.12.y.git ~/l612
+2026-12-22T14:03:09.8758208Z [36;1mgit clone --depth 1 https://github.com/unifreq/linux-6.12.y.git ~/l612[0m
+2026-12-22T14:03:09.8783650Z shell: /usr/bin/bash -e {0}
+2026-12-22T14:03:09.8784012Z ##[endgroup]
+2026-12-22T14:03:09.8839658Z Cloning into '/home/runner/l612'...
+2026-12-22T14:03:50.7387461Z Updating files:  33% (29891/88343)
+2026-12-22T14:03:50.7839328Z Updating files:  34% (30037/88343)
+2026-12-22T14:03:50.8273811Z Updating files:  35% (30921/88343)
+2026-12-22T14:03:50.8691026Z Updating files:  36% (31804/88343)
+2026-12-22T14:03:50.9176775Z Updating files:  37% (32687/88343)
+2026-12-22T14:03:50.9720899Z Updating files:  38% (33571/88343)
+2026-12-22T14:03:51.4923288Z Updating files:  39% (34454/88343)
+2026-12-22T14:03:51.7331377Z Updating files:  40% (35338/88343)
+2026-12-22T14:03:52.1934963Z Updating files:  40% (35429/88343)
+2026-12-22T14:03:52.2433562Z Updating files:  41% (36221/88343)
+2026-12-22T14:03:52.2856107Z Updating files:  42% (37105/88343)
+2026-12-22T14:03:52.3125368Z Updating files:  43% (37988/88343)
+2026-12-22T14:03:52.3577162Z Updating files:  44% (38871/88343)
+2026-12-22T14:03:52.3939190Z Updating files:  45% (39755/88343)
+2026-12-22T14:03:52.4432451Z Updating files:  46% (40638/88343)
+2026-12-22T14:03:52.4884498Z Updating files:  47% (41522/88343)
+2026-12-22T14:03:52.5460182Z Updating files:  48% (42405/88343)
+2026-12-22T14:03:52.5911761Z Updating files:  49% (43289/88343)
+2026-12-22T14:03:52.6469033Z Updating files:  50% (44172/88343)
+2026-12-22T14:03:52.6946985Z Updating files:  51% (45055/88343)
+2026-12-22T14:03:52.7317758Z Updating files:  52% (45939/88343)
+2026-12-22T14:03:52.7346497Z Updating files:  52% (46769/88343)
+2026-12-22T14:03:52.7838734Z Updating files:  53% (46822/88343)
+2026-12-22T14:03:52.8338143Z Updating files:  54% (47706/88343)
+2026-12-22T14:03:52.9006357Z Updating files:  55% (48589/88343)
+2026-12-22T14:03:52.9737559Z Updating files:  56% (49473/88343)
+2026-12-22T14:03:53.0349271Z Updating files:  57% (50356/88343)
+2026-12-22T14:03:53.1186754Z Updating files:  58% (51239/88343)
+2026-12-22T14:03:53.1901099Z Updating files:  59% (52123/88343)
+2026-12-22T14:03:53.2664828Z Updating files:  60% (53006/88343)
+2026-12-22T14:03:53.3421438Z Updating files:  61% (53890/88343)
+2026-12-22T14:03:53.3872363Z Updating files:  62% (54773/88343)
+2026-12-22T14:03:53.4354018Z Updating files:  63% (55657/88343)
+2026-12-22T14:03:53.4924238Z Updating files:  64% (56540/88343)
+2026-12-22T14:03:53.5375423Z Updating files:  65% (57423/88343)
+2026-12-22T14:03:53.5931925Z Updating files:  66% (58307/88343)
+2026-12-22T14:03:53.6748262Z Updating files:  67% (59190/88343)
+2026-12-22T14:03:53.7116286Z Updating files:  68% (60074/88343)
+2026-12-22T14:03:53.7319374Z Updating files:  69% (60957/88343)
+2026-12-22T14:03:53.7567019Z Updating files:  69% (61469/88343)
+2026-12-22T14:03:53.8157510Z Updating files:  70% (61841/88343)
+2026-12-22T14:03:53.8698393Z Updating files:  71% (62724/88343)
+2026-12-22T14:03:53.9163338Z Updating files:  72% (63607/88343)
+2026-12-22T14:03:53.9765231Z Updating files:  73% (64491/88343)
+2026-12-22T14:03:54.0417957Z Updating files:  74% (65374/88343)
+2026-12-22T14:03:54.0857345Z Updating files:  75% (66258/88343)
+2026-12-22T14:03:54.1108309Z Updating files:  76% (67141/88343)
+2026-12-22T14:03:54.1386093Z Updating files:  77% (68025/88343)
+2026-12-22T14:03:54.2207379Z Updating files:  78% (68908/88343)
+2026-12-22T14:03:54.2506068Z Updating files:  79% (69791/88343)
+2026-12-22T14:03:54.2876631Z Updating files:  80% (70675/88343)
+2026-12-22T14:03:54.3232489Z Updating files:  81% (71558/88343)
+2026-12-22T14:03:54.3637891Z Updating files:  82% (72442/88343)
+2026-12-22T14:03:54.4217764Z Updating files:  83% (73325/88343)
+2026-12-22T14:03:54.4848352Z Updating files:  84% (74209/88343)
+2026-12-22T14:03:54.5404746Z Updating files:  85% (75092/88343)
+2026-12-22T14:03:54.5892403Z Updating files:  86% (75975/88343)
+2026-12-22T14:03:54.6215173Z Updating files:  87% (76859/88343)
+2026-12-22T14:03:54.6720086Z Updating files:  88% (77742/88343)
+2026-12-22T14:03:54.7319008Z Updating files:  89% (78626/88343)
+2026-12-22T14:03:54.7366902Z Updating files:  89% (79431/88343)
+2026-12-22T14:03:54.7778577Z Updating files:  90% (79509/88343)
+2026-12-22T14:03:54.8113334Z Updating files:  91% (80393/88343)
+2026-12-22T14:03:54.8387017Z Updating files:  92% (81276/88343)
+2026-12-22T14:03:54.9310249Z Updating files:  93% (82159/88343)
+2026-12-22T14:03:54.9656355Z Updating files:  94% (83043/88343)
+2026-12-22T14:03:54.9960434Z Updating files:  95% (83926/88343)
+2026-12-22T14:03:55.0213776Z Updating files:  96% (84810/88343)
+2026-12-22T14:03:55.0492142Z Updating files:  97% (85693/88343)
+2026-12-22T14:03:55.0755254Z Updating files:  98% (86577/88343)
+2026-12-22T14:03:55.0983461Z Updating files:  99% (87460/88343)
+2026-12-22T14:03:55.0984217Z Updating files: 100% (88343/88343)
+2026-12-22T14:03:55.0985072Z Updating files: 100% (88343/88343), done.
+2026-12-22T14:03:55.1724065Z ##[group]Run cd ~/l612
+2026-12-22T14:03:55.1724611Z [36;1mcd ~/l612[0m
+2026-12-22T14:03:55.1724985Z [36;1mcp $GITHUB_WORKSPACE/config-6.12.120-ophub .config[0m
+2026-12-22T14:03:55.1725461Z [36;1msed -i 's/^SUBLEVEL = .*/SUBLEVEL = 120/;s/^EXTRAVERSION =.*/EXTRAVERSION =/' Makefile[0m
+2026-12-22T14:03:55.1726025Z [36;1msed -i 's/^CONFIG_LOCALVERSION=.*/CONFIG_LOCALVERSION="-ophub"/' .config[0m
+2026-12-22T14:03:55.1726459Z [36;1mmake ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- olddefconfig[0m
+2026-12-22T14:03:55.1726863Z [36;1mmake ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- modules_prepare[0m
+2026-12-22T14:03:55.1749471Z shell: /usr/bin/bash -e {0}
+2026-12-22T14:03:55.1749755Z ##[endgroup]
+2026-12-22T14:03:55.4635886Z   HOSTCC  scripts/basic/fixdep
+2026-12-22T14:03:55.7582646Z   HOSTCC  scripts/kconfig/conf.o
+2026-12-22T14:03:55.9086048Z   HOSTCC  scripts/kconfig/confdata.o
+2026-12-22T14:03:56.0984215Z   HOSTCC  scripts/kconfig/expr.o
+2026-12-22T14:03:56.2991042Z   LEX     scripts/kconfig/lexer.lex.c
+2026-12-22T14:03:56.3399360Z   YACC    scripts/kconfig/parser.tab.[ch]
+2026-12-22T14:03:56.4571514Z   HOSTCC  scripts/kconfig/lexer.lex.o
+2026-12-22T14:03:56.6770000Z   HOSTCC  scripts/kconfig/menu.o
+2026-12-22T14:03:56.8249697Z   HOSTCC  scripts/kconfig/parser.tab.o
+2026-12-22T14:03:57.0239271Z   HOSTCC  scripts/kconfig/preprocess.o
+2026-12-22T14:03:57.1194218Z   HOSTCC  scripts/kconfig/symbol.o
+2026-12-22T14:03:57.3471746Z   HOSTCC  scripts/kconfig/util.o
+2026-12-22T14:03:57.3853487Z   HOSTLD  scripts/kconfig/conf
+2026-12-22T14:03:59.4978787Z #
+2026-12-22T14:03:59.4979179Z # configuration written to .config
+2026-12-22T14:03:59.4979531Z #
+2026-12-22T14:03:59.9658268Z   HOSTCC  scripts/dtc/dtc.o
+2026-12-22T14:04:00.0304512Z   HOSTCC  scripts/dtc/flattree.o
+2026-12-22T14:04:00.2285899Z   HOSTCC  scripts/dtc/fstree.o
+2026-12-22T14:04:00.2700292Z   HOSTCC  scripts/dtc/data.o
+2026-12-22T14:04:00.3756219Z   HOSTCC  scripts/dtc/livetree.o
+2026-12-22T14:04:00.5935530Z   HOSTCC  scripts/dtc/treesource.o
+2026-12-22T14:04:00.6981959Z   HOSTCC  scripts/dtc/srcpos.o
+2026-12-22T14:04:00.7865714Z   HOSTCC  scripts/dtc/checks.o
+2026-12-22T14:04:01.1135072Z   HOSTCC  scripts/dtc/util.o
+2026-12-22T14:04:01.2194697Z   LEX     scripts/dtc/dtc-lexer.lex.c
+2026-12-22T14:04:01.2238401Z   YACC    scripts/dtc/dtc-parser.tab.[ch]
+2026-12-22T14:04:01.2699141Z   HOSTCC  scripts/dtc/dtc-lexer.lex.o
+2026-12-22T14:04:01.4525634Z   HOSTCC  scripts/dtc/dtc-parser.tab.o
+2026-12-22T14:04:01.6300313Z   HOSTLD  scripts/dtc/dtc
+2026-12-22T14:04:01.6468840Z   HOSTCC  scripts/dtc/libfdt/fdt.o
+2026-12-22T14:04:01.7174333Z   HOSTCC  scripts/dtc/libfdt/fdt_ro.o
+2026-12-22T14:04:01.9092597Z   HOSTCC  scripts/dtc/libfdt/fdt_wip.o
+2026-12-22T14:04:01.9747687Z   HOSTCC  scripts/dtc/libfdt/fdt_sw.o
+2026-12-22T14:04:02.0851460Z   HOSTCC  scripts/dtc/libfdt/fdt_rw.o
+2026-12-22T14:04:02.1885490Z   HOSTCC  scripts/dtc/libfdt/fdt_strerror.o
+2026-12-22T14:04:02.3080720Z   HOSTCC  scripts/dtc/libfdt/fdt_empty_tree.o
+2026-12-22T14:04:02.4251150Z   HOSTCC  scripts/dtc/libfdt/fdt_addresses.o
+2026-12-22T14:04:02.5380363Z   HOSTCC  scripts/dtc/libfdt/fdt_overlay.o
+2026-12-22T14:04:02.6589781Z   HOSTCC  scripts/dtc/fdtoverlay.o
+2026-12-22T14:04:02.7850960Z   HOSTLD  scripts/dtc/fdtoverlay
+2026-12-22T14:04:02.8141671Z   HOSTCC  scripts/selinux/genheaders/genheaders
+2026-12-22T14:04:02.9649230Z   HOSTCC  scripts/selinux/mdp/mdp
+2026-12-22T14:04:03.3456301Z   HOSTCC  scripts/kallsyms
+2026-12-22T14:04:03.5974809Z   HOSTCC  scripts/sorttable
+2026-12-22T14:04:03.8886107Z   HOSTCC  scripts/asn1_compiler
+2026-12-22T14:04:04.1455662Z   UPD     include/config/kernel.release
+2026-12-22T14:04:04.1506820Z   WRAP    arch/arm64/include/generated/uapi/asm/kvm_para.h
+2026-12-22T14:04:04.1513651Z   WRAP    arch/arm64/include/generated/uapi/asm/errno.h
+2026-12-22T14:04:04.1520804Z   WRAP    arch/arm64/include/generated/uapi/asm/ioctl.h
+2026-12-22T14:04:04.1528536Z   WRAP    arch/arm64/include/generated/uapi/asm/ioctls.h
+2026-12-22T14:04:04.1535043Z   WRAP    arch/arm64/include/generated/uapi/asm/ipcbuf.h
+2026-12-22T14:04:04.1540816Z   WRAP    arch/arm64/include/generated/uapi/asm/msgbuf.h
+2026-12-22T14:04:04.1547740Z   WRAP    arch/arm64/include/generated/uapi/asm/poll.h
+2026-12-22T14:04:04.1554468Z   WRAP    arch/arm64/include/generated/uapi/asm/resource.h
+2026-12-22T14:04:04.1560188Z   WRAP    arch/arm64/include/generated/uapi/asm/sembuf.h
+2026-12-22T14:04:04.1567666Z   WRAP    arch/arm64/include/generated/uapi/asm/shmbuf.h
+2026-12-22T14:04:04.1574305Z   WRAP    arch/arm64/include/generated/uapi/asm/siginfo.h
+2026-12-22T14:04:04.1580533Z   WRAP    arch/arm64/include/generated/uapi/asm/socket.h
+2026-12-22T14:04:04.1587287Z   WRAP    arch/arm64/include/generated/uapi/asm/sockios.h
+2026-12-22T14:04:04.1594097Z   WRAP    arch/arm64/include/generated/uapi/asm/stat.h
+2026-12-22T14:04:04.1599831Z   WRAP    arch/arm64/include/generated/uapi/asm/swab.h
+2026-12-22T14:04:04.1607302Z   WRAP    arch/arm64/include/generated/uapi/asm/termbits.h
+2026-12-22T14:04:04.1614093Z   WRAP    arch/arm64/include/generated/uapi/asm/termios.h
+2026-12-22T14:04:04.1619996Z   WRAP    arch/arm64/include/generated/uapi/asm/types.h
+2026-12-22T14:04:04.1627678Z   SYSHDR  arch/arm64/include/generated/uapi/asm/unistd_64.h
+2026-12-22T14:04:04.1754062Z   WRAP    arch/arm64/include/generated/asm/early_ioremap.h
+2026-12-22T14:04:04.1760003Z   WRAP    arch/arm64/include/generated/asm/mcs_spinlock.h
+2026-12-22T14:04:04.1767662Z   WRAP    arch/arm64/include/generated/asm/mmzone.h
+2026-12-22T14:04:04.1774476Z   WRAP    arch/arm64/include/generated/asm/qrwlock.h
+2026-12-22T14:04:04.1780465Z   WRAP    arch/arm64/include/generated/asm/qspinlock.h
+2026-12-22T14:04:04.1787306Z   WRAP    arch/arm64/include/generated/asm/parport.h
+2026-12-22T14:04:04.1793864Z   WRAP    arch/arm64/include/generated/asm/user.h
+2026-12-22T14:04:04.1800240Z   WRAP    arch/arm64/include/generated/asm/cfi.h
+2026-12-22T14:04:04.1806468Z   WRAP    arch/arm64/include/generated/asm/delay.h
+2026-12-22T14:04:04.1813091Z   WRAP    arch/arm64/include/generated/asm/div64.h
+2026-12-22T14:04:04.1819247Z   WRAP    arch/arm64/include/generated/asm/dma-mapping.h
+2026-12-22T14:04:04.1825719Z   WRAP    arch/arm64/include/generated/asm/dma.h
+2026-12-22T14:04:04.1833193Z   WRAP    arch/arm64/include/generated/asm/emergency-restart.h
+2026-12-22T14:04:04.1839580Z   WRAP    arch/arm64/include/generated/asm/hw_irq.h
+2026-12-22T14:04:04.1846114Z   WRAP    arch/arm64/include/generated/asm/irq_regs.h
+2026-12-22T14:04:04.1853018Z   WRAP    arch/arm64/include/generated/asm/kdebug.h
+2026-12-22T14:04:04.1858764Z   WRAP    arch/arm64/include/generated/asm/kmap_size.h
+2026-12-22T14:04:04.1864982Z   WRAP    arch/arm64/include/generated/asm/local.h
+2026-12-22T14:04:04.1871168Z   WRAP    arch/arm64/include/generated/asm/local64.h
+2026-12-22T14:04:04.1877226Z   WRAP    arch/arm64/include/generated/asm/mmiowb.h
+2026-12-22T14:04:04.1883574Z   WRAP    arch/arm64/include/generated/asm/msi.h
+2026-12-22T14:04:04.1889588Z   WRAP    arch/arm64/include/generated/asm/serial.h
+2026-12-22T14:04:04.1895836Z   WRAP    arch/arm64/include/generated/asm/softirq_stack.h
+2026-12-22T14:04:04.1901843Z   WRAP    arch/arm64/include/generated/asm/switch_to.h
+2026-12-22T14:04:04.1907799Z   WRAP    arch/arm64/include/generated/asm/trace_clock.h
+2026-12-22T14:04:04.1914468Z   WRAP    arch/arm64/include/generated/asm/vga.h
+2026-12-22T14:04:04.1920729Z   WRAP    arch/arm64/include/generated/asm/video.h
+2026-12-22T14:04:04.1928931Z   SYSTBL  arch/arm64/include/generated/asm/syscall_table_32.h
+2026-12-22T14:04:04.2020415Z   SYSTBL  arch/arm64/include/generated/asm/syscall_table_64.h
+2026-12-22T14:04:04.2102123Z   SYSHDR  arch/arm64/include/generated/asm/unistd_32.h
+2026-12-22T14:04:04.2213730Z   SYSHDR  arch/arm64/include/generated/asm/unistd_compat_32.h
+2026-12-22T14:04:04.2369515Z   UPD     include/generated/uapi/linux/version.h
+2026-12-22T14:04:04.2427807Z   UPD     include/generated/utsrelease.h
+2026-12-22T14:04:04.2541527Z   UPD     include/generated/compile.h
+2026-12-22T14:04:04.2633987Z   GEN     arch/arm64/include/generated/asm/cpucap-defs.h
+2026-12-22T14:04:04.2671474Z   GEN     arch/arm64/include/generated/asm/sysreg-defs.h
+2026-12-22T14:04:04.2861125Z   CC      scripts/mod/empty.o
+2026-12-22T14:04:04.3080972Z   HOSTCC  scripts/mod/mk_elfconfig
+2026-12-22T14:04:04.3660770Z   MKELF   scripts/mod/elfconfig.h
+2026-12-22T14:04:04.3674286Z   HOSTCC  scripts/mod/modpost.o
+2026-12-22T14:04:04.7334487Z   CC      scripts/mod/devicetable-offsets.s
+2026-12-22T14:04:04.7651549Z   UPD     scripts/mod/devicetable-offsets.h
+2026-12-22T14:04:04.7678005Z   HOSTCC  scripts/mod/file2alias.o
+2026-12-22T14:04:05.1530107Z   HOSTCC  scripts/mod/sumversion.o
+2026-12-22T14:04:05.2591955Z   HOSTCC  scripts/mod/symsearch.o
+2026-12-22T14:04:05.3257753Z   HOSTLD  scripts/mod/modpost
+2026-12-22T14:04:05.3620884Z   UPD     include/generated/timeconst.h
+2026-12-22T14:04:05.3650434Z   CC      kernel/bounds.s
+2026-12-22T14:04:05.4217491Z   UPD     include/generated/bounds.h
+2026-12-22T14:04:05.4245360Z   CC      arch/arm64/kernel/asm-offsets.s
+2026-12-22T14:04:05.7688057Z   UPD     include/generated/asm-offsets.h
+2026-12-22T14:04:05.7714752Z   CALL    scripts/checksyscalls.sh
+2026-12-22T14:04:05.7945562Z   CHKSHA1 include/linux/atomic/atomic-arch-fallback.h
+2026-12-22T14:04:05.8003697Z   CHKSHA1 include/linux/atomic/atomic-instrumented.h
+2026-12-22T14:04:05.8061283Z   CHKSHA1 include/linux/atomic/atomic-long.h
+2026-12-22T14:04:05.8191499Z   LDS     arch/arm64/kernel/vdso/vdso.lds
+2026-12-22T14:04:05.8306239Z   CC      arch/arm64/kernel/vdso/vgettimeofday.o
+2026-12-22T14:04:05.9251871Z   AS      arch/arm64/kernel/vdso/note.o
+2026-12-22T14:04:05.9506891Z   AS      arch/arm64/kernel/vdso/sigreturn.o
+2026-12-22T14:04:05.9809548Z   CC      arch/arm64/kernel/vdso/vgetrandom.o
+2026-12-22T14:04:06.2094057Z   AS      arch/arm64/kernel/vdso/vgetrandom-chacha.o
+2026-12-22T14:04:06.2484941Z   LD      arch/arm64/kernel/vdso/vdso.so.dbg
+2026-12-22T14:04:06.2543573Z   VDSOSYM include/generated/vdso-offsets.h
+2026-12-22T14:04:06.2873962Z   OBJCOPY arch/arm64/kernel/vdso/vdso.so
+2026-12-22T14:04:06.2937418Z   HOSTCC  scripts/unifdef
+2026-12-22T14:04:06.5662909Z   HDRINST usr/include/asm-generic/sembuf.h
+2026-12-22T14:04:06.5716348Z   HDRINST usr/include/asm-generic/param.h
+2026-12-22T14:04:06.5766971Z   HDRINST usr/include/asm-generic/errno.h
+2026-12-22T14:04:06.5821966Z   HDRINST usr/include/asm-generic/signal.h
+2026-12-22T14:04:06.5874574Z   HDRINST usr/include/asm-generic/sockios.h
+2026-12-22T14:04:06.5925418Z   HDRINST usr/include/asm-generic/swab.h
+2026-12-22T14:04:06.5977745Z   HDRINST usr/include/asm-generic/mman.h
+2026-12-22T14:04:06.6030231Z   HDRINST usr/include/asm-generic/bpf_perf_event.h
+2026-12-22T14:04:06.6080757Z   HDRINST usr/include/asm-generic/statfs.h
+2026-12-22T14:04:06.6133186Z   HDRINST usr/include/asm-generic/fcntl.h
+2026-12-22T14:04:06.6189849Z   HDRINST usr/include/asm-generic/socket.h
+2026-12-22T14:04:06.6244985Z   HDRINST usr/include/asm-generic/ipcbuf.h
+2026-12-22T14:04:06.6298426Z   HDRINST usr/include/asm-generic/errno-base.h
+2026-12-22T14:04:06.6348974Z   HDRINST usr/include/asm-generic/unistd.h
+2026-12-22T14:04:06.6427322Z   HDRINST usr/include/asm-generic/ioctl.h
+2026-12-22T14:04:06.6485233Z   HDRINST usr/include/asm-generic/signal-defs.h
+2026-12-22T14:04:06.6538862Z   HDRINST usr/include/asm-generic/termbits.h
+2026-12-22T14:04:06.6593656Z   HDRINST usr/include/asm-generic/termios.h
+2026-12-22T14:04:06.6645617Z   HDRINST usr/include/asm-generic/ioctls.h
+2026-12-22T14:04:06.6700138Z   HDRINST usr/include/asm-generic/siginfo.h
+2026-12-22T14:04:06.6764193Z   HDRINST usr/include/asm-generic/poll.h
+2026-12-22T14:04:06.6814551Z   HDRINST usr/include/asm-generic/setup.h
+2026-12-22T14:04:06.6865140Z   HDRINST usr/include/asm-generic/resource.h
+2026-12-22T14:04:06.6917128Z   HDRINST usr/include/asm-generic/kvm_para.h
+2026-12-22T14:04:06.6966799Z   HDRINST usr/include/asm-generic/posix_types.h
+2026-12-22T14:04:06.7019493Z   HDRINST usr/include/asm-generic/msgbuf.h
+2026-12-22T14:04:06.7069585Z   HDRINST usr/include/asm-generic/mman-common.h
+2026-12-22T14:04:06.7122620Z   HDRINST usr/include/asm-generic/hugetlb_encode.h
+2026-12-22T14:04:06.7173311Z   HDRINST usr/include/asm-generic/stat.h
+2026-12-22T14:04:06.7224289Z   HDRINST usr/include/asm-generic/int-ll64.h
+2026-12-22T14:04:06.7276529Z   HDRINST usr/include/asm-generic/int-l64.h
+2026-12-22T14:04:06.7326228Z   HDRINST usr/include/asm-generic/auxvec.h
+2026-12-22T14:04:06.7373977Z   HDRINST usr/include/asm-generic/types.h
+2026-12-22T14:04:06.7423020Z   HDRINST usr/include/asm-generic/bitsperlong.h
+2026-12-22T14:04:06.7474732Z   HDRINST usr/include/asm-generic/ucontext.h
+2026-12-22T14:04:06.7523506Z   HDRINST usr/include/asm-generic/shmbuf.h
+2026-12-22T14:04:06.7575807Z   HDRINST usr/include/asm-generic/termbits-common.h
+2026-12-22T14:04:06.7626524Z   HDRINST usr/include/drm/drm_mode.h
+2026-12-22T14:04:06.7711452Z   HDRINST usr/include/drm/panthor_drm.h
+2026-12-22T14:04:06.7788128Z   HDRINST usr/include/drm/tegra_drm.h
+2026-12-22T14:04:06.7861772Z   HDRINST usr/include/drm/rocket_accel.h
+2026-12-22T14:04:06.7913496Z   HDRINST usr/include/drm/msm_drm.h
+2026-12-22T14:04:06.7977064Z   HDRINST usr/include/drm/vc4_drm.h
+2026-12-22T14:04:06.8037733Z   HDRINST usr/include/drm/v3d_drm.h
+2026-12-22T14:04:06.8106545Z   HDRINST usr/include/drm/xe_drm.h
+2026-12-22T14:04:06.8202610Z   HDRINST usr/include/drm/drm_fourcc.h
+2026-12-22T14:04:06.8303842Z   HDRINST usr/include/drm/drm_sarea.h
+2026-12-22T14:04:06.8354392Z   HDRINST usr/include/drm/armada_drm.h
+2026-12-22T14:04:06.8403548Z   HDRINST usr/include/drm/drm.h
+2026-12-22T14:04:06.8492488Z   HDRINST usr/include/drm/pvr_drm.h
+2026-12-22T14:04:06.8575019Z   HDRINST usr/include/drm/radeon_drm.h
+2026-12-22T14:04:06.8658092Z   HDRINST usr/include/drm/i915_drm.h
+2026-12-22T14:04:06.8808430Z   HDRINST usr/include/drm/vmwgfx_drm.h
+2026-12-22T14:04:06.8888837Z   HDRINST usr/include/drm/exynos_drm.h
+2026-12-22T14:04:06.8948452Z   HDRINST usr/include/drm/omap_drm.h
+2026-12-22T14:04:06.9000683Z   HDRINST usr/include/drm/etnaviv_drm.h
+2026-12-22T14:04:06.9058896Z   HDRINST usr/include/drm/ivpu_accel.h
+2026-12-22T14:04:06.9118633Z   HDRINST usr/include/drm/qaic_accel.h
+2026-12-22T14:04:06.9178267Z   HDRINST usr/include/drm/amdgpu_drm.h
+2026-12-22T14:04:06.9262705Z   HDRINST usr/include/drm/nouveau_drm.h
+2026-12-22T14:04:06.9323466Z   HDRINST usr/include/drm/panfrost_drm.h
+2026-12-22T14:04:06.9378967Z   HDRINST usr/include/drm/vgem_drm.h
+2026-12-22T14:04:06.9427289Z   HDRINST usr/include/drm/qxl_drm.h
+2026-12-22T14:04:06.9479317Z   HDRINST usr/include/drm/virtgpu_drm.h
+2026-12-22T14:04:06.9533055Z   HDRINST usr/include/drm/habanalabs_accel.h
+2026-12-22T14:04:06.9640740Z   HDRINST usr/include/drm/lima_drm.h
+2026-12-22T14:04:06.9695871Z   HDRINST usr/include/linux/ppp-comp.h
+2026-12-22T14:04:06.9746730Z   HDRINST usr/include/linux/atmioc.h
+2026-12-22T14:04:06.9796166Z   HDRINST usr/include/linux/fadvise.h
+2026-12-22T14:04:06.9845242Z   HDRINST usr/include/linux/in_route.h
+2026-12-22T14:04:06.9894894Z   HDRINST usr/include/linux/joystick.h
+2026-12-22T14:04:06.9948504Z   HDRINST usr/include/linux/ppp-ioctl.h
+2026-12-22T14:04:07.0004729Z   HDRINST usr/include/linux/landlock.h
+2026-12-22T14:04:07.0065287Z   HDRINST usr/include/linux/ipv6_route.h
+2026-12-22T14:04:07.0115612Z   HDRINST usr/include/linux/x25.h
+2026-12-22T14:04:07.0168149Z   HDRINST usr/include/linux/nvram.h
+2026-12-22T14:04:07.0219186Z   HDRINST usr/include/linux/llc.h
+2026-12-22T14:04:07.0273242Z   HDRINST usr/include/linux/serial_reg.h
+2026-12-22T14:04:07.0334944Z   HDRINST usr/include/linux/virtio_bt.h
+2026-12-22T14:04:07.0391721Z   HDRINST usr/include/linux/sched/types.h
+2026-12-22T14:04:07.0444332Z   HDRINST usr/include/linux/virtio_crypto.h
+2026-12-22T14:04:07.0506386Z   HDRINST usr/include/linux/kexec.h
+2026-12-22T14:04:07.0559434Z   HDRINST usr/include/linux/hiddev.h
+2026-12-22T14:04:07.0615346Z   HDRINST usr/include/linux/magic.h
+2026-12-22T14:04:07.0667283Z   HDRINST usr/include/linux/scif_ioctl.h
+2026-12-22T14:04:07.0721757Z   HDRINST usr/include/linux/dw100.h
+2026-12-22T14:04:07.0771211Z   HDRINST usr/include/linux/ip_vs.h
+2026-12-22T14:04:07.0833024Z   HDRINST usr/include/linux/nfs4_mount.h
+2026-12-22T14:04:07.0886489Z   HDRINST usr/include/linux/aspeed-video.h
+2026-12-22T14:04:07.0936588Z   HDRINST usr/include/linux/if_ppp.h
+2026-12-22T14:04:07.0983993Z   HDRINST usr/include/linux/futex.h
+2026-12-22T14:04:07.1038318Z   HDRINST usr/include/linux/cryptouser.h
+2026-12-22T14:04:07.1094017Z   HDRINST usr/include/linux/atm_zatm.h
+2026-12-22T14:04:07.1146824Z   HDRINST usr/include/linux/atmsap.h
+2026-12-22T14:04:07.1198842Z   HDRINST usr/include/linux/sem.h
+2026-12-22T14:04:07.1252228Z   HDRINST usr/include/linux/dvb/video.h
+2026-12-22T14:04:07.1306577Z   HDRINST usr/include/linux/dvb/frontend.h
+2026-12-22T14:04:07.1382534Z   HDRINST usr/include/linux/dvb/ca.h
+2026-12-22T14:04:07.1433726Z   HDRINST usr/include/linux/dvb/osd.h
+2026-12-22T14:04:07.1487703Z   HDRINST usr/include/linux/dvb/version.h
+2026-12-22T14:04:07.1536489Z   HDRINST usr/include/linux/dvb/net.h
+2026-12-22T14:04:07.1587840Z   HDRINST usr/include/linux/dvb/audio.h
+2026-12-22T14:04:07.1638406Z   HDRINST usr/include/linux/dvb/dmx.h
+2026-12-22T14:04:07.1696550Z   HDRINST usr/include/linux/keyboard.h
+2026-12-22T14:04:07.1761983Z   HDRINST usr/include/linux/netfilter/xt_connlabel.h
+2026-12-22T14:04:07.1810234Z   HDRINST usr/include/linux/netfilter/xt_string.h
+2026-12-22T14:04:07.1859405Z   HDRINST usr/include/linux/netfilter/xt_CONNMARK.h
+2026-12-22T14:04:07.1906850Z   HDRINST usr/include/linux/netfilter/xt_RATEEST.h
+2026-12-22T14:04:07.1957144Z   HDRINST usr/include/linux/netfilter/xt_SYNPROXY.h
+2026-12-22T14:04:07.2005451Z   HDRINST usr/include/linux/netfilter/xt_iprange.h
+2026-12-22T14:04:07.2057355Z   HDRINST usr/include/linux/netfilter/x_tables.h
+2026-12-22T14:04:07.2111364Z   HDRINST usr/include/linux/netfilter/xt_CHECKSUM.h
+2026-12-22T14:04:07.2162919Z   HDRINST usr/include/linux/netfilter/xt_IDLETIMER.h
+2026-12-22T14:04:07.2212217Z   HDRINST usr/include/linux/netfilter/xt_devgroup.h
+2026-12-22T14:04:07.2261820Z   HDRINST usr/include/linux/netfilter/xt_policy.h
+2026-12-22T14:04:07.2312207Z   HDRINST usr/include/linux/netfilter/xt_LOG.h
+2026-12-22T14:04:07.2360444Z   HDRINST usr/include/linux/netfilter/xt_conntrack.h
+2026-12-22T14:04:07.2411563Z   HDRINST usr/include/linux/netfilter/nfnetlink_queue.h
+2026-12-22T14:04:07.2464892Z   HDRINST usr/include/linux/netfilter/xt_HMARK.h
+2026-12-22T14:04:07.2514402Z   HDRINST usr/include/linux/netfilter/xt_NFQUEUE.h
+2026-12-22T14:04:07.2563956Z   HDRINST usr/include/linux/netfilter/xt_ipvs.h
+2026-12-22T14:04:07.2612438Z   HDRINST usr/include/linux/netfilter/nf_tables.h
+2026-12-22T14:04:07.2707550Z   HDRINST usr/include/linux/netfilter/nfnetlink_cthelper.h
+2026-12-22T14:04:07.2759698Z   HDRINST usr/include/linux/netfilter/xt_connlimit.h
+2026-12-22T14:04:07.2809165Z   HDRINST usr/include/linux/netfilter/nfnetlink_compat.h
+2026-12-22T14:04:07.2861640Z   HDRINST usr/include/linux/netfilter/nf_conntrack_tuple_common.h
+2026-12-22T14:04:07.2910936Z   HDRINST usr/include/linux/netfilter/xt_TPROXY.h
+2026-12-22T14:04:07.2963681Z   HDRINST usr/include/linux/netfilter/xt_rpfilter.h
+2026-12-22T14:04:07.3011941Z   HDRINST usr/include/linux/netfilter/xt_state.h
+2026-12-22T14:04:07.3062522Z   HDRINST usr/include/linux/netfilter/xt_TCPMSS.h
+2026-12-22T14:04:07.3110218Z   HDRINST usr/include/linux/netfilter/xt_statistic.h
+2026-12-22T14:04:07.3161011Z   HDRINST usr/include/linux/netfilter/xt_connbytes.h
+2026-12-22T14:04:07.3209997Z   HDRINST usr/include/linux/netfilter/nf_conntrack_sctp.h
+2026-12-22T14:04:07.3261494Z   HDRINST usr/include/linux/netfilter/xt_SECMARK.h
+2026-12-22T14:04:07.3309843Z   HDRINST usr/include/linux/netfilter/xt_hashlimit.h
+2026-12-22T14:04:07.3364665Z   HDRINST usr/include/linux/netfilter/xt_cgroup.h
+2026-12-22T14:04:07.3415033Z   HDRINST usr/include/linux/netfilter/xt_nfacct.h
+2026-12-22T14:04:07.3466660Z   HDRINST usr/include/linux/netfilter/xt_addrtype.h
+2026-12-22T14:04:07.3515736Z   HDRINST usr/include/linux/netfilter/xt_owner.h
+2026-12-22T14:04:07.3564757Z   HDRINST usr/include/linux/netfilter/nfnetlink_cttimeout.h
+2026-12-22T14:04:07.3613539Z   HDRINST usr/include/linux/netfilter/xt_cluster.h
+2026-12-22T14:04:07.3660211Z   HDRINST usr/include/linux/netfilter/xt_realm.h
+2026-12-22T14:04:07.3708106Z   HDRINST usr/include/linux/netfilter/nf_conntrack_tcp.h
+2026-12-22T14:04:07.3756590Z   HDRINST usr/include/linux/netfilter/xt_bpf.h
+2026-12-22T14:04:07.3803632Z   HDRINST usr/include/linux/netfilter/xt_multiport.h
+2026-12-22T14:04:07.3852322Z   HDRINST usr/include/linux/netfilter/xt_tcpudp.h
+2026-12-22T14:04:07.3899173Z   HDRINST usr/include/linux/netfilter/xt_sctp.h
+2026-12-22T14:04:07.3949423Z   HDRINST usr/include/linux/netfilter/xt_set.h
+2026-12-22T14:04:07.3999821Z   HDRINST usr/include/linux/netfilter/xt_length.h
+2026-12-22T14:04:07.4049431Z   HDRINST usr/include/linux/netfilter/xt_LED.h
+2026-12-22T14:04:07.4099005Z   HDRINST usr/include/linux/netfilter/xt_quota.h
+2026-12-22T14:04:07.4152662Z   HDRINST usr/include/linux/netfilter/xt_u32.h
+2026-12-22T14:04:07.4204677Z   HDRINST usr/include/linux/netfilter/xt_mark.h
+2026-12-22T14:04:07.4255896Z   HDRINST usr/include/linux/netfilter/xt_connmark.h
+2026-12-22T14:04:07.4308308Z   HDRINST usr/include/linux/netfilter/xt_time.h
+2026-12-22T14:04:07.4359517Z   HDRINST usr/include/linux/netfilter/nf_conntrack_ftp.h
+2026-12-22T14:04:07.4410384Z   HDRINST usr/include/linux/netfilter/xt_dccp.h
+2026-12-22T14:04:07.4464330Z   HDRINST usr/include/linux/netfilter/xt_NFLOG.h
+2026-12-22T14:04:07.4515701Z   HDRINST usr/include/linux/netfilter/xt_ecn.h
+2026-12-22T14:04:07.4570631Z   HDRINST usr/include/linux/netfilter/nfnetlink.h
+2026-12-22T14:04:07.4626947Z   HDRINST usr/include/linux/netfilter/ipset/ip_set_hash.h
+2026-12-22T14:04:07.4680141Z   HDRINST usr/include/linux/netfilter/ipset/ip_set.h
+2026-12-22T14:04:07.4741498Z   HDRINST usr/include/linux/netfilter/ipset/ip_set_list.h
+2026-12-22T14:04:07.4794858Z   HDRINST usr/include/linux/netfilter/ipset/ip_set_bitmap.h
+2026-12-22T14:04:07.4846686Z   HDRINST usr/include/linux/netfilter/xt_recent.h
+2026-12-22T14:04:07.4899277Z   HDRINST usr/include/linux/netfilter/nfnetlink_conntrack.h
+2026-12-22T14:04:07.4958030Z   HDRINST usr/include/linux/netfilter/nfnetlink_log.h
+2026-12-22T14:04:07.5008832Z   HDRINST usr/include/linux/netfilter/nfnetlink_osf.h
+2026-12-22T14:04:07.5058340Z   HDRINST usr/include/linux/netfilter/xt_helper.h
+2026-12-22T14:04:07.5106329Z   HDRINST usr/include/linux/netfilter/xt_l2tp.h
+2026-12-22T14:04:07.5156826Z   HDRINST usr/include/linux/netfilter/nf_conntrack_common.h
+2026-12-22T14:04:07.5209351Z   HDRINST usr/include/linux/netfilter/xt_FLOWOFFLOAD.h
+2026-12-22T14:04:07.5257952Z   HDRINST usr/include/linux/netfilter/xt_mac.h
+2026-12-22T14:04:07.5305822Z   HDRINST usr/include/linux/netfilter/xt_CONNSECMARK.h
+2026-12-22T14:04:07.5353895Z   HDRINST usr/include/linux/netfilter/xt_CT.h
+2026-12-22T14:04:07.5401681Z   HDRINST usr/include/linux/netfilter/xt_osf.h
+2026-12-22T14:04:07.5449585Z   HDRINST usr/include/linux/netfilter/xt_dscp.h
+2026-12-22T14:04:07.5497655Z   HDRINST usr/include/linux/netfilter/xt_ipcomp.h
+2026-12-22T14:04:07.5545188Z   HDRINST usr/include/linux/netfilter/xt_esp.h
+2026-12-22T14:04:07.5592633Z   HDRINST usr/include/linux/netfilter/xt_tcpmss.h
+2026-12-22T14:04:07.5639495Z   HDRINST usr/include/linux/netfilter/nf_nat.h
+2026-12-22T14:04:07.5689467Z   HDRINST usr/include/linux/netfilter/xt_physdev.h
+2026-12-22T14:04:07.5738552Z   HDRINST usr/include/linux/netfilter/xt_MARK.h
+2026-12-22T14:04:07.5786310Z   HDRINST usr/include/linux/netfilter/xt_rateest.h
+2026-12-22T14:04:07.5835102Z   HDRINST usr/include/linux/netfilter/nf_synproxy.h
+2026-12-22T14:04:07.5884541Z   HDRINST usr/include/linux/netfilter/nfnetlink_hook.h
+2026-12-22T14:04:07.5934734Z   HDRINST usr/include/linux/netfilter/nf_log.h
+2026-12-22T14:04:07.5983811Z   HDRINST usr/include/linux/netfilter/xt_TCPOPTSTRIP.h
+2026-12-22T14:04:07.6032819Z   HDRINST usr/include/linux/netfilter/nfnetlink_acct.h
+2026-12-22T14:04:07.6083272Z   HDRINST usr/include/linux/netfilter/xt_DSCP.h
+2026-12-22T14:04:07.6131793Z   HDRINST usr/include/linux/netfilter/nf_tables_compat.h
+2026-12-22T14:04:07.6181202Z   HDRINST usr/include/linux/netfilter/xt_comment.h
+2026-12-22T14:04:07.6228598Z   HDRINST usr/include/linux/netfilter/xt_pkttype.h
+2026-12-22T14:04:07.6278593Z   HDRINST usr/include/linux/netfilter/xt_cpu.h
+2026-12-22T14:04:07.6328764Z   HDRINST usr/include/linux/netfilter/xt_socket.h
+2026-12-22T14:04:07.6377401Z   HDRINST usr/include/linux/netfilter/xt_limit.h
+2026-12-22T14:04:07.6424413Z   HDRINST usr/include/linux/netfilter/xt_AUDIT.h
+2026-12-22T14:04:07.6473355Z   HDRINST usr/include/linux/netfilter/xt_CLASSIFY.h
+2026-12-22T14:04:07.6519981Z   HDRINST usr/include/linux/netfilter/xt_TEE.h
+2026-12-22T14:04:07.6571413Z   HDRINST usr/include/linux/pfkeyv2.h
+2026-12-22T14:04:07.6627949Z   HDRINST usr/include/linux/lwtunnel.h
+2026-12-22T14:04:07.6681105Z   HDRINST usr/include/linux/pg.h
+2026-12-22T14:04:07.6730029Z   HDRINST usr/include/linux/netfilter_ipv6.h
+2026-12-22T14:04:07.6782464Z   HDRINST usr/include/linux/pkt_sched.h
+2026-12-22T14:04:07.6859937Z   HDRINST usr/include/linux/nitro_enclaves.h
+2026-12-22T14:04:07.6918690Z   HDRINST usr/include/linux/serio.h
+2026-12-22T14:04:07.6973958Z   HDRINST usr/include/linux/am437x-vpfe.h
+2026-12-22T14:04:07.7024027Z   HDRINST usr/include/linux/fscrypt.h
+2026-12-22T14:04:07.7081531Z   HDRINST usr/include/linux/param.h
+2026-12-22T14:04:07.7129646Z   HDRINST usr/include/linux/wireguard.h
+2026-12-22T14:04:07.7185222Z   HDRINST usr/include/linux/sound.h
+2026-12-22T14:04:07.7234305Z   HDRINST usr/include/linux/psci.h
+2026-12-22T14:04:07.7285454Z   HDRINST usr/include/linux/netrom.h
+2026-12-22T14:04:07.7333704Z   HDRINST usr/include/linux/synclink.h
+2026-12-22T14:04:07.7391158Z   HDRINST usr/include/linux/irqnr.h
+2026-12-22T14:04:07.7438019Z   HDRINST usr/include/linux/cciss_defs.h
+2026-12-22T14:04:07.7490960Z   HDRINST usr/include/linux/seg6.h
+2026-12-22T14:04:07.7543009Z   HDRINST usr/include/linux/netfilter_ipv4.h
+2026-12-22T14:04:07.7596011Z   HDRINST usr/include/linux/affs_hardblocks.h
+2026-12-22T14:04:07.7646499Z   HDRINST usr/include/linux/batman_adv.h
+2026-12-22T14:04:07.7708517Z   HDRINST usr/include/linux/xattr.h
+2026-12-22T14:04:07.7759518Z   HDRINST usr/include/linux/rio_mport_cdev.h
+2026-12-22T14:04:07.7816236Z   HDRINST usr/include/linux/mount.h
+2026-12-22T14:04:07.7870840Z   HDRINST usr/include/linux/virtio_scmi.h
+2026-12-22T14:04:07.7919712Z   HDRINST usr/include/linux/tipc_sockets_diag.h
+2026-12-22T14:04:07.7970062Z   HDRINST usr/include/linux/if_tun.h
+2026-12-22T14:04:07.8022748Z   HDRINST usr/include/linux/errno.h
+2026-12-22T14:04:07.8070450Z   HDRINST usr/include/linux/if_fddi.h
+2026-12-22T14:04:07.8124663Z   HDRINST usr/include/linux/vfio_ccw.h
+2026-12-22T14:04:07.8175697Z   HDRINST usr/include/linux/atmbr2684.h
+2026-12-22T14:04:07.8227419Z   HDRINST usr/include/linux/signal.h
+2026-12-22T14:04:07.8276997Z   HDRINST usr/include/linux/string.h
+2026-12-22T14:04:07.8326011Z   HDRINST usr/include/linux/seg6_genl.h
+2026-12-22T14:04:07.8374941Z   HDRINST usr/include/linux/if_x25.h
+2026-12-22T14:04:07.8423871Z   HDRINST usr/include/linux/atm_eni.h
+2026-12-22T14:04:07.8472547Z   HDRINST usr/include/linux/isst_if.h
+2026-12-22T14:04:07.8533882Z   HDRINST usr/include/linux/v4l2-dv-timings.h
+2026-12-22T14:04:07.8607426Z   HDRINST usr/include/linux/usb/gadgetfs.h
+2026-12-22T14:04:07.8656685Z   HDRINST usr/include/linux/usb/video.h
+2026-12-22T14:04:07.8719470Z   HDRINST usr/include/linux/usb/midi.h
+2026-12-22T14:04:07.8769380Z   HDRINST usr/include/linux/usb/g_printer.h
+2026-12-22T14:04:07.8818018Z   HDRINST usr/include/linux/usb/g_uvc.h
+2026-12-22T14:04:07.8865882Z   HDRINST usr/include/linux/usb/cdc.h
+2026-12-22T14:04:07.8924978Z   HDRINST usr/include/linux/usb/cdc-wdm.h
+2026-12-22T14:04:07.8973143Z   HDRINST usr/include/linux/usb/charger.h
+2026-12-22T14:04:07.9020035Z   HDRINST usr/include/linux/usb/raw_gadget.h
+2026-12-22T14:04:07.9074807Z   HDRINST usr/include/linux/usb/g_hid.h
+2026-12-22T14:04:07.9123622Z   HDRINST usr/include/linux/usb/tmc.h
+2026-12-22T14:04:07.9175008Z   HDRINST usr/include/linux/usb/functionfs.h
+2026-12-22T14:04:07.9235784Z   HDRINST usr/include/linux/usb/audio.h
+2026-12-22T14:04:07.9306136Z   HDRINST usr/include/linux/usb/ch9.h
+2026-12-22T14:04:07.9390149Z   HDRINST usr/include/linux/usb/ch11.h
+2026-12-22T14:04:07.9447990Z   HDRINST usr/include/linux/if_addrlabel.h
+2026-12-22T14:04:07.9495745Z   HDRINST usr/include/linux/time_types.h
+2026-12-22T14:04:07.9544555Z   HDRINST usr/include/linux/serial.h
+2026-12-22T14:04:07.9596982Z   HDRINST usr/include/linux/bpf.h
+2026-12-22T14:04:07.9904294Z   HDRINST usr/include/linux/snmp.h
+2026-12-22T14:04:07.9967699Z   HDRINST usr/include/linux/auto_dev-ioctl.h
+2026-12-22T14:04:08.0026171Z   HDRINST usr/include/linux/trace_mmap.h
+2026-12-22T14:04:08.0076441Z   HDRINST usr/include/linux/fiemap.h
+2026-12-22T14:04:08.0128638Z   HDRINST usr/include/linux/blkzoned.h
+2026-12-22T14:04:08.0185662Z   HDRINST usr/include/linux/kd.h
+2026-12-22T14:04:08.0246892Z   HDRINST usr/include/linux/rxrpc.h
+2026-12-22T14:04:08.0304191Z   HDRINST usr/include/linux/sysinfo.h
+2026-12-22T14:04:08.0356791Z   HDRINST usr/include/linux/un.h
+2026-12-22T14:04:08.0409018Z   HDRINST usr/include/linux/gsmmux.h
+2026-12-22T14:04:08.0470571Z   HDRINST usr/include/linux/zorro_ids.h
+2026-12-22T14:04:08.0556386Z   HDRINST usr/include/linux/cramfs_fs.h
+2026-12-22T14:04:08.0619312Z   HDRINST usr/include/linux/netconf.h
+2026-12-22T14:04:08.0675165Z   HDRINST usr/include/linux/utsname.h
+2026-12-22T14:04:08.0731342Z   HDRINST usr/include/linux/cec.h
+2026-12-22T14:04:08.0827057Z   HDRINST usr/include/linux/soundcard.h
+2026-12-22T14:04:08.0928272Z   HDRINST usr/include/linux/handshake.h
+2026-12-22T14:04:08.0983690Z   HDRINST usr/include/linux/atmmpc.h
+2026-12-22T14:04:08.1041151Z   HDRINST usr/include/linux/sockios.h
+2026-12-22T14:04:08.1100699Z   HDRINST usr/include/linux/atmdev.h
+2026-12-22T14:04:08.1163226Z   HDRINST usr/include/linux/swab.h
+2026-12-22T14:04:08.1226739Z   HDRINST usr/include/linux/if_ether.h
+2026-12-22T14:04:08.1290621Z   HDRINST usr/include/linux/gen_stats.h
+2026-12-22T14:04:08.1346585Z   HDRINST usr/include/linux/arm_sdei.h
+2026-12-22T14:04:08.1402879Z   HDRINST usr/include/linux/openvswitch.h
+2026-12-22T14:04:08.1493772Z   HDRINST usr/include/linux/limits.h
+2026-12-22T14:04:08.1547673Z   HDRINST usr/include/linux/stm.h
+2026-12-22T14:04:08.1604991Z   HDRINST usr/include/linux/videodev2.h
+2026-12-22T14:04:08.1762846Z   HDRINST usr/include/linux/input-event-codes.h
+2026-12-22T14:04:08.1851621Z   HDRINST usr/include/linux/if_eql.h
+2026-12-22T14:04:08.1906241Z   HDRINST usr/include/linux/mctp.h
+2026-12-22T14:04:08.1957587Z   HDRINST usr/include/linux/virtio_scsi.h
+2026-12-22T14:04:08.2010980Z   HDRINST usr/include/linux/npcm-video.h
+2026-12-22T14:04:08.2060832Z   HDRINST usr/include/linux/atm_nicstar.h
+2026-12-22T14:04:08.2109985Z   HDRINST usr/include/linux/quota.h
+2026-12-22T14:04:08.2163080Z   HDRINST usr/include/linux/v4l2-subdev.h
+2026-12-22T14:04:08.2218973Z   HDRINST usr/include/linux/vbox_vmmdev_types.h
+2026-12-22T14:04:08.2276999Z   HDRINST usr/include/linux/dccp.h
+2026-12-22T14:04:08.2331680Z   HDRINST usr/include/linux/inet_diag.h
+2026-12-22T14:04:08.2384207Z   HDRINST usr/include/linux/input.h
+2026-12-22T14:04:08.2446082Z   HDRINST usr/include/linux/tty_flags.h
+2026-12-22T14:04:08.2496387Z   HDRINST usr/include/linux/packet_diag.h
+2026-12-22T14:04:08.2544928Z   HDRINST usr/include/linux/ext4.h
+2026-12-22T14:04:08.2595805Z   HDRINST usr/include/linux/nvme_ioctl.h
+2026-12-22T14:04:08.2645866Z   HDRINST usr/include/linux/if_hippi.h
+2026-12-22T14:04:08.2696742Z   HDRINST usr/include/linux/ppp_defs.h
+2026-12-22T14:04:08.2749323Z   HDRINST usr/include/linux/taskstats.h
+2026-12-22T14:04:08.2804396Z   HDRINST usr/include/linux/io_uring.h
+2026-12-22T14:04:08.2871164Z   HDRINST usr/include/linux/um_timetravel.h
+2026-12-22T14:04:08.2927326Z   HDRINST usr/include/linux/virtio_blk.h
+2026-12-22T14:04:08.2982985Z   HDRINST usr/include/linux/dma-heap.h
+2026-12-22T14:04:08.3033349Z   HDRINST usr/include/linux/times.h
+2026-12-22T14:04:08.3081286Z   HDRINST usr/include/linux/kcm.h
+2026-12-22T14:04:08.3129084Z   HDRINST usr/include/linux/gtp.h
+2026-12-22T14:04:08.3177845Z   HDRINST usr/include/linux/virtio_gpu.h
+2026-12-22T14:04:08.3234244Z   HDRINST usr/include/linux/hdlc/ioctl.h
+2026-12-22T14:04:08.3283762Z   HDRINST usr/include/linux/ife.h
+2026-12-22T14:04:08.3331060Z   HDRINST usr/include/linux/filter.h
+2026-12-22T14:04:08.3381533Z   HDRINST usr/include/linux/posix_acl_xattr.h
+2026-12-22T14:04:08.3429621Z   HDRINST usr/include/linux/sonet.h
+2026-12-22T14:04:08.3478657Z   HDRINST usr/include/linux/tty.h
+2026-12-22T14:04:08.3527262Z   HDRINST usr/include/linux/switchtec_ioctl.h
+2026-12-22T14:04:08.3578571Z   HDRINST usr/include/linux/byteorder/big_endian.h
+2026-12-22T14:04:08.3633149Z   HDRINST usr/include/linux/byteorder/little_endian.h
+2026-12-22T14:04:08.3686081Z   HDRINST usr/include/linux/l2tp.h
+2026-12-22T14:04:08.3740469Z   HDRINST usr/include/linux/pr.h
+2026-12-22T14:04:08.3790223Z   HDRINST usr/include/linux/rio_cm_cdev.h
+2026-12-22T14:04:08.3841040Z   HDRINST usr/include/linux/acct.h
+2026-12-22T14:04:08.3893019Z   HDRINST usr/include/linux/vbox_err.h
+2026-12-22T14:04:08.3945457Z   HDRINST usr/include/linux/capability.h
+2026-12-22T14:04:08.4003559Z   HDRINST usr/include/linux/shm.h
+2026-12-22T14:04:08.4054919Z   HDRINST usr/include/linux/target_core_user.h
+2026-12-22T14:04:08.4107622Z   HDRINST usr/include/linux/coda.h
+2026-12-22T14:04:08.4172896Z   HDRINST usr/include/linux/nsfs.h
+2026-12-22T14:04:08.4222324Z   HDRINST usr/include/linux/ipv6.h
+2026-12-22T14:04:08.4275636Z   HDRINST usr/include/linux/fs.h
+2026-12-22T14:04:08.4341967Z   HDRINST usr/include/linux/atm_idt77105.h
+2026-12-22T14:04:08.4389873Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_LOG.h
+2026-12-22T14:04:08.4437464Z   HDRINST usr/include/linux/netfilter_ipv4/ip_tables.h
+2026-12-22T14:04:08.4491830Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_ttl.h
+2026-12-22T14:04:08.4540303Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_TTL.h
+2026-12-22T14:04:08.4588824Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_REJECT.h
+2026-12-22T14:04:08.4637763Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_ECN.h
+2026-12-22T14:04:08.4685769Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_ah.h
+2026-12-22T14:04:08.4733789Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_ecn.h
+2026-12-22T14:04:08.4781003Z   HDRINST usr/include/linux/netfilter_ipv4/ipt_CLUSTERIP.h
+2026-12-22T14:04:08.4829519Z   HDRINST usr/include/linux/netdev.h
+2026-12-22T14:04:08.4881564Z   HDRINST usr/include/linux/perf_event.h
+2026-12-22T14:04:08.4966981Z   HDRINST usr/include/linux/bsg.h
+2026-12-22T14:04:08.5016944Z   HDRINST usr/include/linux/kernel-page-flags.h
+2026-12-22T14:04:08.5066446Z   HDRINST usr/include/linux/if.h
+2026-12-22T14:04:08.5124942Z   HDRINST usr/include/linux/max2175.h
+2026-12-22T14:04:08.5175769Z   HDRINST usr/include/linux/pfrut.h
+2026-12-22T14:04:08.5229322Z   HDRINST usr/include/linux/ip6_tunnel.h
+2026-12-22T14:04:08.5277684Z   HDRINST usr/include/linux/toshiba.h
+2026-12-22T14:04:08.5328467Z   HDRINST usr/include/linux/dlmconstants.h
+2026-12-22T14:04:08.5379084Z   HDRINST usr/include/linux/icmpv6.h
+2026-12-22T14:04:08.5431702Z   HDRINST usr/include/linux/idxd.h
+2026-12-22T14:04:08.5487293Z   HDRINST usr/include/linux/suspend_ioctls.h
+2026-12-22T14:04:08.5535258Z   HDRINST usr/include/linux/ivtvfb.h
+2026-12-22T14:04:08.5583042Z   HDRINST usr/include/linux/psp-sev.h
+2026-12-22T14:04:08.5638050Z   HDRINST usr/include/linux/xdp_diag.h
+2026-12-22T14:04:08.5687430Z   HDRINST usr/include/linux/v4l2-mediabus.h
+2026-12-22T14:04:08.5740297Z   HDRINST usr/include/linux/can.h
+2026-12-22T14:04:08.5798358Z   HDRINST usr/include/linux/tc_ematch/tc_em_meta.h
+2026-12-22T14:04:08.5848148Z   HDRINST usr/include/linux/tc_ematch/tc_em_ipt.h
+2026-12-22T14:04:08.5895871Z   HDRINST usr/include/linux/tc_ematch/tc_em_cmp.h
+2026-12-22T14:04:08.5944730Z   HDRINST usr/include/linux/tc_ematch/tc_em_nbyte.h
+2026-12-22T14:04:08.5991418Z   HDRINST usr/include/linux/tc_ematch/tc_em_text.h
+2026-12-22T14:04:08.6038392Z   HDRINST usr/include/linux/ioam6_iptunnel.h
+2026-12-22T14:04:08.6087000Z   HDRINST usr/include/linux/virtio_i2c.h
+2026-12-22T14:04:08.6135857Z   HDRINST usr/include/linux/userfaultfd.h
+2026-12-22T14:04:08.6193128Z   HDRINST usr/include/linux/kernel.h
+2026-12-22T14:04:08.6240638Z   HDRINST usr/include/linux/hw_breakpoint.h
+2026-12-22T14:04:08.6287872Z   HDRINST usr/include/linux/xilinx-v4l2-controls.h
+2026-12-22T14:04:08.6337722Z   HDRINST usr/include/linux/netlink.h
+2026-12-22T14:04:08.6395369Z   HDRINST usr/include/linux/vdpa.h
+2026-12-22T14:04:08.6444464Z   HDRINST usr/include/linux/ndctl.h
+2026-12-22T14:04:08.6497561Z   HDRINST usr/include/linux/virtio_input.h
+2026-12-22T14:04:08.6545091Z   HDRINST usr/include/linux/dma-buf.h
+2026-12-22T14:04:08.6598879Z   HDRINST usr/include/linux/mmtimer.h
+2026-12-22T14:04:08.6647366Z   HDRINST usr/include/linux/virtio_gpio.h
+2026-12-22T14:04:08.6695660Z   HDRINST usr/include/linux/udp.h
+2026-12-22T14:04:08.6745152Z   HDRINST usr/include/linux/fib_rules.h
+2026-12-22T14:04:08.6794269Z   HDRINST usr/include/linux/efs_fs_sb.h
+2026-12-22T14:04:08.6843380Z   HDRINST usr/include/linux/if_xdp.h
+2026-12-22T14:04:08.6894484Z   HDRINST usr/include/linux/dns_resolver.h
+2026-12-22T14:04:08.6945901Z   HDRINST usr/include/linux/gameport.h
+2026-12-22T14:04:08.6994166Z   HDRINST usr/include/linux/mman.h
+2026-12-22T14:04:08.7043445Z   HDRINST usr/include/linux/nfs_idmap.h
+2026-12-22T14:04:08.7091197Z   HDRINST usr/include/linux/sock_diag.h
+2026-12-22T14:04:08.7140353Z   HDRINST usr/include/linux/mtio.h
+2026-12-22T14:04:08.7194068Z   HDRINST usr/include/linux/ila.h
+2026-12-22T14:04:08.7242181Z   HDRINST usr/include/linux/uinput.h
+2026-12-22T14:04:08.7296494Z   HDRINST usr/include/linux/chio.h
+2026-12-22T14:04:08.7349339Z   HDRINST usr/include/linux/qrtr.h
+2026-12-22T14:04:08.7397134Z   HDRINST usr/include/linux/bpf_perf_event.h
+2026-12-22T14:04:08.7445111Z   HDRINST usr/include/linux/bits.h
+2026-12-22T14:04:08.7493368Z   HDRINST usr/include/linux/pkt_cls.h
+2026-12-22T14:04:08.7558771Z   HDRINST usr/include/linux/hdlc.h
+2026-12-22T14:04:08.7608422Z   HDRINST usr/include/linux/nfs3.h
+2026-12-22T14:04:08.7659600Z   HDRINST usr/include/linux/if_pppol2tp.h
+2026-12-22T14:04:08.7711019Z   HDRINST usr/include/linux/eventfd.h
+2026-12-22T14:04:08.7759846Z   HDRINST usr/include/linux/ipmi_msgdefs.h
+2026-12-22T14:04:08.7808874Z   HDRINST usr/include/linux/reboot.h
+2026-12-22T14:04:08.7857438Z   HDRINST usr/include/linux/veth.h
+2026-12-22T14:04:08.7904780Z   HDRINST usr/include/linux/btrfs_tree.h
+2026-12-22T14:04:08.7984718Z   HDRINST usr/include/linux/caif/if_caif.h
+2026-12-22T14:04:08.8033882Z   HDRINST usr/include/linux/caif/caif_socket.h
+2026-12-22T14:04:08.8088605Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_REJECT.h
+2026-12-22T14:04:08.8137974Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_frag.h
+2026-12-22T14:04:08.8187864Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_srh.h
+2026-12-22T14:04:08.8240389Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_LOG.h
+2026-12-22T14:04:08.8289842Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_opts.h
+2026-12-22T14:04:08.8338766Z   HDRINST usr/include/linux/netfilter_ipv6/ip6_tables.h
+2026-12-22T14:04:08.8397044Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_ah.h
+2026-12-22T14:04:08.8447576Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_ipv6header.h
+2026-12-22T14:04:08.8496603Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_HL.h
+2026-12-22T14:04:08.8546174Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_NPT.h
+2026-12-22T14:04:08.8595290Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_mh.h
+2026-12-22T14:04:08.8644220Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_hl.h
+2026-12-22T14:04:08.8694092Z   HDRINST usr/include/linux/netfilter_ipv6/ip6t_rt.h
+2026-12-22T14:04:08.8743836Z   HDRINST usr/include/linux/atmlec.h
+2026-12-22T14:04:08.8797276Z   HDRINST usr/include/linux/icmp.h
+2026-12-22T14:04:08.8851834Z   HDRINST usr/include/linux/cgroupstats.h
+2026-12-22T14:04:08.8902274Z   HDRINST usr/include/linux/hsr_netlink.h
+2026-12-22T14:04:08.8952488Z   HDRINST usr/include/linux/fsl_hypervisor.h
+2026-12-22T14:04:08.9006398Z   HDRINST usr/include/linux/wireless.h
+2026-12-22T14:04:08.9089492Z   HDRINST usr/include/linux/nfs4.h
+2026-12-22T14:04:08.9143415Z   HDRINST usr/include/linux/zorro.h
+2026-12-22T14:04:08.9196780Z   HDRINST usr/include/linux/vmcore.h
+2026-12-22T14:04:08.9245897Z   HDRINST usr/include/linux/netfilter_bridge.h
+2026-12-22T14:04:08.9295019Z   HDRINST usr/include/linux/capi.h
+2026-12-22T14:04:08.9346057Z   HDRINST usr/include/linux/const.h
+2026-12-22T14:04:08.9395406Z   HDRINST usr/include/linux/rds.h
+2026-12-22T14:04:08.9453636Z   HDRINST usr/include/linux/audit.h
+2026-12-22T14:04:08.9521223Z   HDRINST usr/include/linux/can/raw.h
+2026-12-22T14:04:08.9571495Z   HDRINST usr/include/linux/can/vxcan.h
+2026-12-22T14:04:08.9618852Z   HDRINST usr/include/linux/can/netlink.h
+2026-12-22T14:04:08.9671273Z   HDRINST usr/include/linux/can/j1939.h
+2026-12-22T14:04:08.9722381Z   HDRINST usr/include/linux/can/isotp.h
+2026-12-22T14:04:08.9776132Z   HDRINST usr/include/linux/can/bcm.h
+2026-12-22T14:04:08.9827836Z   HDRINST usr/include/linux/can/error.h
+2026-12-22T14:04:08.9880533Z   HDRINST usr/include/linux/can/gw.h
+2026-12-22T14:04:08.9936081Z   HDRINST usr/include/linux/uvcvideo.h
+2026-12-22T14:04:08.9986403Z   HDRINST usr/include/linux/errqueue.h
+2026-12-22T14:04:09.0036131Z   HDRINST usr/include/linux/bcm933xx_hcs.h
+2026-12-22T14:04:09.0084058Z   HDRINST usr/include/linux/timerfd.h
+2026-12-22T14:04:09.0133808Z   HDRINST usr/include/linux/thp7312.h
+2026-12-22T14:04:09.0183076Z   HDRINST usr/include/linux/fcntl.h
+2026-12-22T14:04:09.0239900Z   HDRINST usr/include/linux/ppdev.h
+2026-12-22T14:04:09.0290734Z   HDRINST usr/include/linux/mroute6.h
+2026-12-22T14:04:09.0344155Z   HDRINST usr/include/linux/vfio_zdev.h
+2026-12-22T14:04:09.0393952Z   HDRINST usr/include/linux/aspeed-lpc-ctrl.h
+2026-12-22T14:04:09.0442807Z   HDRINST usr/include/linux/i2o-dev.h
+2026-12-22T14:04:09.0500679Z   HDRINST usr/include/linux/vsockmon.h
+2026-12-22T14:04:09.0551308Z   HDRINST usr/include/linux/map_to_7segment.h
+2026-12-22T14:04:09.0607436Z   HDRINST usr/include/linux/switch.h
+2026-12-22T14:04:09.0657169Z   HDRINST usr/include/linux/nfsacl.h
+2026-12-22T14:04:09.0705865Z   HDRINST usr/include/linux/route.h
+2026-12-22T14:04:09.0756518Z   HDRINST usr/include/linux/ivtv.h
+2026-12-22T14:04:09.0809181Z   HDRINST usr/include/linux/spi/spidev.h
+2026-12-22T14:04:09.0863462Z   HDRINST usr/include/linux/spi/spi.h
+2026-12-22T14:04:09.0913885Z   HDRINST usr/include/linux/cdrom.h
+2026-12-22T14:04:09.0989062Z   HDRINST usr/include/linux/virtio_console.h
+2026-12-22T14:04:09.1039485Z   HDRINST usr/include/linux/cxl_mem.h
+2026-12-22T14:04:09.1094900Z   HDRINST usr/include/linux/atmarp.h
+2026-12-22T14:04:09.1144454Z   HDRINST usr/include/linux/dpll.h
+2026-12-22T14:04:09.1198786Z   HDRINST usr/include/linux/socket.h
+2026-12-22T14:04:09.1248093Z   HDRINST usr/include/linux/if_fc.h
+2026-12-22T14:04:09.1297010Z   HDRINST usr/include/linux/mei.h
+2026-12-22T14:04:09.1350600Z   HDRINST usr/include/linux/sctp.h
+2026-12-22T14:04:09.1430740Z   HDRINST usr/include/linux/if_bridge.h
+2026-12-22T14:04:09.1497422Z   HDRINST usr/include/linux/auto_fs4.h
+2026-12-22T14:04:09.1547873Z   HDRINST usr/include/linux/mempolicy.h
+2026-12-22T14:04:09.1599385Z   HDRINST usr/include/linux/atmsvc.h
+2026-12-22T14:04:09.1649961Z   HDRINST usr/include/linux/tee.h
+2026-12-22T14:04:09.1709141Z   HDRINST usr/include/linux/loadpin.h
+2026-12-22T14:04:09.1759872Z   HDRINST usr/include/linux/lirc.h
+2026-12-22T14:04:09.1814659Z   HDRINST usr/include/linux/hidraw.h
+2026-12-22T14:04:09.1864562Z   HDRINST usr/include/linux/wwan.h
+2026-12-22T14:04:09.1912678Z   HDRINST usr/include/linux/securebits.h
+2026-12-22T14:04:09.1962687Z   HDRINST usr/include/linux/utime.h
+2026-12-22T14:04:09.2010289Z   HDRINST usr/include/linux/nfsd_netlink.h
+2026-12-22T14:04:09.2060134Z   HDRINST usr/include/linux/pmu.h
+2026-12-22T14:04:09.2112462Z   HDRINST usr/include/linux/in.h
+2026-12-22T14:04:09.2170305Z   HDRINST usr/include/linux/phonet.h
+2026-12-22T14:04:09.2223762Z   HDRINST usr/include/linux/user_events.h
+2026-12-22T14:04:09.2275434Z   HDRINST usr/include/linux/vm_sockets_diag.h
+2026-12-22T14:04:09.2324963Z   HDRINST usr/include/linux/ipmi.h
+2026-12-22T14:04:09.2386018Z   HDRINST usr/include/linux/rose.h
+2026-12-22T14:04:09.2436616Z   HDRINST usr/include/linux/i2c.h
+2026-12-22T14:04:09.2490160Z   HDRINST usr/include/linux/hyperv.h
+2026-12-22T14:04:09.2548646Z   HDRINST usr/include/linux/udf_fs_i.h
+2026-12-22T14:04:09.2596126Z   HDRINST usr/include/linux/mpls.h
+2026-12-22T14:04:09.2646499Z   HDRINST usr/include/linux/eventpoll.h
+2026-12-22T14:04:09.2696924Z   HDRINST usr/include/linux/bt-bmc.h
+2026-12-22T14:04:09.2746397Z   HDRINST usr/include/linux/if_phonet.h
+2026-12-22T14:04:09.2794615Z   HDRINST usr/include/linux/surface_aggregator/dtx.h
+2026-12-22T14:04:09.2847653Z   HDRINST usr/include/linux/surface_aggregator/cdev.h
+2026-12-22T14:04:09.2899402Z   HDRINST usr/include/linux/unistd.h
+2026-12-22T14:04:09.2948229Z   HDRINST usr/include/linux/cciss_ioctl.h
+2026-12-22T14:04:09.2998294Z   HDRINST usr/include/linux/v4l2-common.h
+2026-12-22T14:04:09.3047197Z   HDRINST usr/include/linux/ioctl.h
+2026-12-22T14:04:09.3095341Z   HDRINST usr/include/linux/vt.h
+2026-12-22T14:04:09.3145879Z   HDRINST usr/include/linux/seccomp.h
+2026-12-22T14:04:09.3199839Z   HDRINST usr/include/linux/msg.h
+2026-12-22T14:04:09.3252669Z   HDRINST usr/include/linux/bpf_common.h
+2026-12-22T14:04:09.3300751Z   HDRINST usr/include/linux/nfs.h
+2026-12-22T14:04:09.3353040Z   HDRINST usr/include/linux/tipc_config.h
+2026-12-22T14:04:09.3414341Z   HDRINST usr/include/linux/inotify.h
+2026-12-22T14:04:09.3464701Z   HDRINST usr/include/linux/if_macsec.h
+2026-12-22T14:04:09.3516795Z   HDRINST usr/include/linux/sched.h
+2026-12-22T14:04:09.3568807Z   HDRINST usr/include/linux/blktrace_api.h
+2026-12-22T14:04:09.3621032Z   HDRINST usr/include/linux/dm-log-userspace.h
+2026-12-22T14:04:09.3679557Z   HDRINST usr/include/linux/stddef.h
+2026-12-22T14:04:09.3731178Z   HDRINST usr/include/linux/cifs/cifs_netlink.h
+2026-12-22T14:04:09.3782513Z   HDRINST usr/include/linux/cifs/cifs_mount.h
+2026-12-22T14:04:09.3832659Z   HDRINST usr/include/linux/nfs2.h
+2026-12-22T14:04:09.3882871Z   HDRINST usr/include/linux/nfs_fs.h
+2026-12-22T14:04:09.3933823Z   HDRINST usr/include/linux/netfilter_bridge/ebt_ip.h
+2026-12-22T14:04:09.3983185Z   HDRINST usr/include/linux/netfilter_bridge/ebtables.h
+2026-12-22T14:04:09.4041396Z   HDRINST usr/include/linux/netfilter_bridge/ebt_nat.h
+2026-12-22T14:04:09.4089891Z   HDRINST usr/include/linux/netfilter_bridge/ebt_nflog.h
+2026-12-22T14:04:09.4138590Z   HDRINST usr/include/linux/netfilter_bridge/ebt_arp.h
+2026-12-22T14:04:09.4187938Z   HDRINST usr/include/linux/netfilter_bridge/ebt_ip6.h
+2026-12-22T14:04:09.4238900Z   HDRINST usr/include/linux/netfilter_bridge/ebt_mark_t.h
+2026-12-22T14:04:09.4289586Z   HDRINST usr/include/linux/netfilter_bridge/ebt_redirect.h
+2026-12-22T14:04:09.4338258Z   HDRINST usr/include/linux/netfilter_bridge/ebt_pkttype.h
+2026-12-22T14:04:09.4387883Z   HDRINST usr/include/linux/netfilter_bridge/ebt_mark_m.h
+2026-12-22T14:04:09.4436428Z   HDRINST usr/include/linux/netfilter_bridge/ebt_log.h
+2026-12-22T14:04:09.4485435Z   HDRINST usr/include/linux/netfilter_bridge/ebt_vlan.h
+2026-12-22T14:04:09.4534556Z   HDRINST usr/include/linux/netfilter_bridge/ebt_limit.h
+2026-12-22T14:04:09.4583238Z   HDRINST usr/include/linux/netfilter_bridge/ebt_among.h
+2026-12-22T14:04:09.4633569Z   HDRINST usr/include/linux/netfilter_bridge/ebt_stp.h
+2026-12-22T14:04:09.4683409Z   HDRINST usr/include/linux/netfilter_bridge/ebt_arpreply.h
+2026-12-22T14:04:09.4732233Z   HDRINST usr/include/linux/netfilter_bridge/ebt_802_3.h
+2026-12-22T14:04:09.4781971Z   HDRINST usr/include/linux/vesa.h
+2026-12-22T14:04:09.4831881Z   HDRINST usr/include/linux/elf-fdpic.h
+2026-12-22T14:04:09.4882651Z   HDRINST usr/include/linux/f2fs.h
+2026-12-22T14:04:09.4936055Z   HDRINST usr/include/linux/ip.h
+2026-12-22T14:04:09.4991254Z   HDRINST usr/include/linux/genwqe/genwqe_card.h
+2026-12-22T14:04:09.5056096Z   HDRINST usr/include/linux/nl80211.h
+2026-12-22T14:04:09.5320969Z   HDRINST usr/include/linux/kernelcapi.h
+2026-12-22T14:04:09.5371042Z   HDRINST usr/include/linux/remoteproc_cdev.h
+2026-12-22T14:04:09.5420841Z   HDRINST usr/include/linux/dlm_plock.h
+2026-12-22T14:04:09.5469784Z   HDRINST usr/include/linux/hash_info.h
+2026-12-22T14:04:09.5518535Z   HDRINST usr/include/linux/tiocl.h
+2026-12-22T14:04:09.5573217Z   HDRINST usr/include/linux/termios.h
+2026-12-22T14:04:09.5622442Z   HDRINST usr/include/linux/in6.h
+2026-12-22T14:04:09.5677219Z   HDRINST usr/include/linux/fsl_mc.h
+2026-12-22T14:04:09.5725417Z   HDRINST usr/include/linux/iommufd.h
+2026-12-22T14:04:09.5794209Z   HDRINST usr/include/linux/if_arcnet.h
+2026-12-22T14:04:09.5844237Z   HDRINST usr/include/linux/msdos_fs.h
+2026-12-22T14:04:09.5897832Z   HDRINST usr/include/linux/net_dropmon.h
+2026-12-22T14:04:09.5947626Z   HDRINST usr/include/linux/virtio_pcidev.h
+2026-12-22T14:04:09.5996162Z   HDRINST usr/include/linux/tc_act/tc_pedit.h
+2026-12-22T14:04:09.6045396Z   HDRINST usr/include/linux/tc_act/tc_tunnel_key.h
+2026-12-22T14:04:09.6093405Z   HDRINST usr/include/linux/tc_act/tc_vlan.h
+2026-12-22T14:04:09.6140789Z   HDRINST usr/include/linux/tc_act/tc_nat.h
+2026-12-22T14:04:09.6188691Z   HDRINST usr/include/linux/tc_act/tc_gate.h
+2026-12-22T14:04:09.6235743Z   HDRINST usr/include/linux/tc_act/tc_gact.h
+2026-12-22T14:04:09.6282380Z   HDRINST usr/include/linux/tc_act/tc_sample.h
+2026-12-22T14:04:09.6329246Z   HDRINST usr/include/linux/tc_act/tc_defact.h
+2026-12-22T14:04:09.6377834Z   HDRINST usr/include/linux/tc_act/tc_skbmod.h
+2026-12-22T14:04:09.6425034Z   HDRINST usr/include/linux/tc_act/tc_ife.h
+2026-12-22T14:04:09.6471752Z   HDRINST usr/include/linux/tc_act/tc_mirred.h
+2026-12-22T14:04:09.6518635Z   HDRINST usr/include/linux/tc_act/tc_ctinfo.h
+2026-12-22T14:04:09.6568365Z   HDRINST usr/include/linux/tc_act/tc_skbedit.h
+2026-12-22T14:04:09.6617105Z   HDRINST usr/include/linux/tc_act/tc_ct.h
+2026-12-22T14:04:09.6664451Z   HDRINST usr/include/linux/tc_act/tc_connmark.h
+2026-12-22T14:04:09.6711298Z   HDRINST usr/include/linux/tc_act/tc_mpls.h
+2026-12-22T14:04:09.6760681Z   HDRINST usr/include/linux/tc_act/tc_csum.h
+2026-12-22T14:04:09.6808090Z   HDRINST usr/include/linux/tc_act/tc_bpf.h
+2026-12-22T14:04:09.6855835Z   HDRINST usr/include/linux/kdev_t.h
+2026-12-22T14:04:09.6903626Z   HDRINST usr/include/linux/if_arp.h
+2026-12-22T14:04:09.6957751Z   HDRINST usr/include/linux/ax25.h
+2026-12-22T14:04:09.7007612Z   HDRINST usr/include/linux/nbd-netlink.h
+2026-12-22T14:04:09.7057475Z   HDRINST usr/include/linux/iio/events.h
+2026-12-22T14:04:09.7106155Z   HDRINST usr/include/linux/iio/buffer.h
+2026-12-22T14:04:09.7154934Z   HDRINST usr/include/linux/iio/types.h
+2026-12-22T14:04:09.7204093Z   HDRINST usr/include/linux/unix_diag.h
+2026-12-22T14:04:09.7254059Z   HDRINST usr/include/linux/dlm.h
+2026-12-22T14:04:09.7303930Z   HDRINST usr/include/linux/i2c-dev.h
+2026-12-22T14:04:09.7353700Z   HDRINST usr/include/linux/rkisp1-config.h
+2026-12-22T14:04:09.7443948Z   HDRINST usr/include/linux/vboxguest.h
+2026-12-22T14:04:09.7500268Z   HDRINST usr/include/linux/netdevice.h
+2026-12-22T14:04:09.7549638Z   HDRINST usr/include/linux/qnxtypes.h
+2026-12-22T14:04:09.7596360Z   HDRINST usr/include/linux/ioam6.h
+2026-12-22T14:04:09.7646574Z   HDRINST usr/include/linux/ptp_clock.h
+2026-12-22T14:04:09.7701842Z   HDRINST usr/include/linux/selinux_netlink.h
+2026-12-22T14:04:09.7751773Z   HDRINST usr/include/linux/virtio_ring.h
+2026-12-22T14:04:09.7805856Z   HDRINST usr/include/linux/poll.h
+2026-12-22T14:04:09.7851289Z   HDRINST usr/include/linux/auto_fs.h
+2026-12-22T14:04:09.7905187Z   HDRINST usr/include/linux/netlink_diag.h
+2026-12-22T14:04:09.7953344Z   HDRINST usr/include/linux/comedi.h
+2026-12-22T14:04:09.8043070Z   HDRINST usr/include/linux/virtio_types.h
+2026-12-22T14:04:09.8091004Z   HDRINST usr/include/linux/adfs_fs.h
+2026-12-22T14:04:09.8140327Z   HDRINST usr/include/linux/seg6_local.h
+2026-12-22T14:04:09.8189023Z   HDRINST usr/include/linux/watch_queue.h
+2026-12-22T14:04:09.8241095Z   HDRINST usr/include/linux/vhost.h
+2026-12-22T14:04:09.8297660Z   HDRINST usr/include/linux/seg6_hmac.h
+2026-12-22T14:04:09.8347750Z   HDRINST usr/include/linux/ioprio.h
+2026-12-22T14:04:09.8399543Z   HDRINST usr/include/linux/thermal.h
+2026-12-22T14:04:09.8452189Z   HDRINST usr/include/linux/raid/md_u.h
+2026-12-22T14:04:09.8503747Z   HDRINST usr/include/linux/raid/md_p.h
+2026-12-22T14:04:09.8566068Z   HDRINST usr/include/linux/atmapi.h
+2026-12-22T14:04:09.8614201Z   HDRINST usr/include/linux/atalk.h
+2026-12-22T14:04:09.8663396Z   HDRINST usr/include/linux/mmc/ioctl.h
+2026-12-22T14:04:09.8713841Z   HDRINST usr/include/linux/i8k.h
+2026-12-22T14:04:09.8762610Z   HDRINST usr/include/linux/vhost_types.h
+2026-12-22T14:04:09.8815499Z   HDRINST usr/include/linux/personality.h
+2026-12-22T14:04:09.8866548Z   HDRINST usr/include/linux/nfsd/export.h
+2026-12-22T14:04:09.8916660Z   HDRINST usr/include/linux/nfsd/debug.h
+2026-12-22T14:04:09.8965642Z   HDRINST usr/include/linux/nfsd/cld.h
+2026-12-22T14:04:09.9016599Z   HDRINST usr/include/linux/nfsd/stats.h
+2026-12-22T14:04:09.9064641Z   HDRINST usr/include/linux/signalfd.h
+2026-12-22T14:04:09.9113645Z   HDRINST usr/include/linux/ethtool.h
+2026-12-22T14:04:09.9234531Z   HDRINST usr/include/linux/fuse.h
+2026-12-22T14:04:09.9307291Z   HDRINST usr/include/linux/nsm.h
+2026-12-22T14:04:09.9354863Z   HDRINST usr/include/linux/rpmsg.h
+2026-12-22T14:04:09.9401933Z   HDRINST usr/include/linux/omapfb.h
+2026-12-22T14:04:09.9454891Z   HDRINST usr/include/linux/cn_proc.h
+2026-12-22T14:04:09.9506915Z   HDRINST usr/include/linux/cuda.h
+2026-12-22T14:04:09.9558073Z   HDRINST usr/include/linux/iso_fs.h
+2026-12-22T14:04:09.9616157Z   HDRINST usr/include/linux/smc_diag.h
+2026-12-22T14:04:09.9667963Z   HDRINST usr/include/linux/fdreg.h
+2026-12-22T14:04:09.9720866Z   HDRINST usr/include/linux/igmp.h
+2026-12-22T14:04:09.9772234Z   HDRINST usr/include/linux/if_alg.h
+2026-12-22T14:04:09.9820218Z   HDRINST usr/include/linux/virtio_iommu.h
+2026-12-22T14:04:09.9869364Z   HDRINST usr/include/linux/pidfd.h
+2026-12-22T14:04:09.9920335Z   HDRINST usr/include/linux/bpqether.h
+2026-12-22T14:04:09.9970700Z   HDRINST usr/include/linux/uleds.h
+2026-12-22T14:04:10.0019317Z   HDRINST usr/include/linux/aspeed-p2a-ctrl.h
+2026-12-22T14:04:10.0069576Z   HDRINST usr/include/linux/resource.h
+2026-12-22T14:04:10.0119473Z   HDRINST usr/include/linux/scc.h
+2026-12-22T14:04:10.0170649Z   HDRINST usr/include/linux/rfkill.h
+2026-12-22T14:04:10.0224497Z   HDRINST usr/include/linux/net_namespace.h
+2026-12-22T14:04:10.0272465Z   HDRINST usr/include/linux/sev-guest.h
+2026-12-22T14:04:10.0322393Z   HDRINST usr/include/linux/fsmap.h
+2026-12-22T14:04:10.0374235Z   HDRINST usr/include/linux/membarrier.h
+2026-12-22T14:04:10.0434307Z   HDRINST usr/include/linux/blkdev.h
+2026-12-22T14:04:10.0482818Z   HDRINST usr/include/linux/btrfs.h
+2026-12-22T14:04:10.0562778Z   HDRINST usr/include/linux/fd.h
+2026-12-22T14:04:10.0621852Z   HDRINST usr/include/linux/exfat.h
+2026-12-22T14:04:10.0670106Z   HDRINST usr/include/linux/wait.h
+2026-12-22T14:04:10.0718699Z   HDRINST usr/include/linux/elf.h
+2026-12-22T14:04:10.0781979Z   HDRINST usr/include/linux/mrp_bridge.h
+2026-12-22T14:04:10.0832496Z   HDRINST usr/include/linux/isdn/capicmd.h
+2026-12-22T14:04:10.0884686Z   HDRINST usr/include/linux/kvm_para.h
+2026-12-22T14:04:10.0934518Z   HDRINST usr/include/linux/netfilter.h
+2026-12-22T14:04:10.0985331Z   HDRINST usr/include/linux/posix_types.h
+2026-12-22T14:04:10.1033952Z   HDRINST usr/include/linux/hdreg.h
+2026-12-22T14:04:10.1100277Z   HDRINST usr/include/linux/qemu_fw_cfg.h
+2026-12-22T14:04:10.1148017Z   HDRINST usr/include/linux/parport.h
+2026-12-22T14:04:10.1197414Z   HDRINST usr/include/linux/misc/bcm_vk.h
+2026-12-22T14:04:10.1246984Z   HDRINST usr/include/linux/reiserfs_fs.h
+2026-12-22T14:04:10.1293718Z   HDRINST usr/include/linux/media.h
+2026-12-22T14:04:10.1352343Z   HDRINST usr/include/linux/uhid.h
+2026-12-22T14:04:10.1405269Z   HDRINST usr/include/linux/screen_info.h
+2026-12-22T14:04:10.1456061Z   HDRINST usr/include/linux/atmclip.h
+2026-12-22T14:04:10.1503066Z   HDRINST usr/include/linux/qnx4_fs.h
+2026-12-22T14:04:10.1553945Z   HDRINST usr/include/linux/reiserfs_xattr.h
+2026-12-22T14:04:10.1601773Z   HDRINST usr/include/linux/wmi.h
+2026-12-22T14:04:10.1651960Z   HDRINST usr/include/linux/pci.h
+2026-12-22T14:04:10.1700390Z   HDRINST usr/include/linux/adb.h
+2026-12-22T14:04:10.1748987Z   HDRINST usr/include/linux/connector.h
+2026-12-22T14:04:10.1798248Z   HDRINST usr/include/linux/pps.h
+2026-12-22T14:04:10.1849155Z   HDRINST usr/include/linux/mptcp.h
+2026-12-22T14:04:10.1902466Z   HDRINST usr/include/linux/if_plip.h
+2026-12-22T14:04:10.1976879Z   HDRINST usr/include/linux/atmppp.h
+2026-12-22T14:04:10.2025827Z   HDRINST usr/include/linux/ioam6_genl.h
+2026-12-22T14:04:10.2074486Z   HDRINST usr/include/linux/if_team.h
+2026-12-22T14:04:10.2123460Z   HDRINST usr/include/linux/firewire-constants.h
+2026-12-22T14:04:10.2171212Z   HDRINST usr/include/linux/btf.h
+2026-12-22T14:04:10.2224951Z   HDRINST usr/include/linux/cachefiles.h
+2026-12-22T14:04:10.2275930Z   HDRINST usr/include/linux/minix_fs.h
+2026-12-22T14:04:10.2325495Z   HDRINST usr/include/linux/hpet.h
+2026-12-22T14:04:10.2374813Z   HDRINST usr/include/linux/virtio_balloon.h
+2026-12-22T14:04:10.2426193Z   HDRINST usr/include/linux/lsm.h
+2026-12-22T14:04:10.2478056Z   HDRINST usr/include/linux/atm_he.h
+2026-12-22T14:04:10.2527366Z   HDRINST usr/include/linux/nfs_mount.h
+2026-12-22T14:04:10.2578079Z   HDRINST usr/include/linux/rpl.h
+2026-12-22T14:04:10.2630065Z   HDRINST usr/include/linux/ipmi_bmc.h
+2026-12-22T14:04:10.2678693Z   HDRINST usr/include/linux/ipmi_ssif_bmc.h
+2026-12-22T14:04:10.2727862Z   HDRINST usr/include/linux/virtio_mem.h
+2026-12-22T14:04:10.2780354Z   HDRINST usr/include/linux/mptcp_pm.h
+2026-12-22T14:04:10.2832521Z   HDRINST usr/include/linux/xfrm.h
+2026-12-22T14:04:10.2892500Z   HDRINST usr/include/linux/falloc.h
+2026-12-22T14:04:10.2944157Z   HDRINST usr/include/linux/lp.h
+2026-12-22T14:04:10.2995516Z   HDRINST usr/include/linux/nubus.h
+2026-12-22T14:04:10.3050079Z   HDRINST usr/include/linux/psample.h
+2026-12-22T14:04:10.3099481Z   HDRINST usr/include/linux/radeonfb.h
+2026-12-22T14:04:10.3148288Z   HDRINST usr/include/linux/if_bonding.h
+2026-12-22T14:04:10.3200820Z   HDRINST usr/include/linux/batadv_packet.h
+2026-12-22T14:04:10.3266599Z   HDRINST usr/include/linux/ublk_cmd.h
+2026-12-22T14:04:10.3324667Z   HDRINST usr/include/linux/vfio.h
+2026-12-22T14:04:10.3424287Z   HDRINST usr/include/linux/ipc.h
+2026-12-22T14:04:10.3475031Z   HDRINST usr/include/linux/fsi.h
+2026-12-22T14:04:10.3525931Z   HDRINST usr/include/linux/tdx-guest.h
+2026-12-22T14:04:10.3575067Z   HDRINST usr/include/linux/smc.h
+2026-12-22T14:04:10.3630679Z   HDRINST usr/include/linux/vm_sockets.h
+2026-12-22T14:04:10.3684389Z   HDRINST usr/include/linux/patchkey.h
+2026-12-22T14:04:10.3733752Z   HDRINST usr/include/linux/sysctl.h
+2026-12-22T14:04:10.3803560Z   HDRINST usr/include/linux/posix_acl.h
+2026-12-22T14:04:10.3852277Z   HDRINST usr/include/linux/kfd_sysfs.h
+2026-12-22T14:04:10.3905082Z   HDRINST usr/include/linux/if_tunnel.h
+2026-12-22T14:04:10.3961166Z   HDRINST usr/include/linux/kcov.h
+2026-12-22T14:04:10.4011845Z   HDRINST usr/include/linux/mei_uuid.h
+2026-12-22T14:04:10.4060425Z   HDRINST usr/include/linux/baycom.h
+2026-12-22T14:04:10.4108099Z   HDRINST usr/include/linux/sonypi.h
+2026-12-22T14:04:10.4160607Z   HDRINST usr/include/linux/sed-opal.h
+2026-12-22T14:04:10.4214153Z   HDRINST usr/include/linux/virtio_config.h
+2026-12-22T14:04:10.4265171Z   HDRINST usr/include/linux/erspan.h
+2026-12-22T14:04:10.4314817Z   HDRINST usr/include/linux/neighbour.h
+2026-12-22T14:04:10.4368007Z   HDRINST usr/include/linux/watchdog.h
+2026-12-22T14:04:10.4420711Z   HDRINST usr/include/linux/nexthop.h
+2026-12-22T14:04:10.4472436Z   HDRINST usr/include/linux/atm.h
+2026-12-22T14:04:10.4530079Z   HDRINST usr/include/linux/nilfs2_api.h
+2026-12-22T14:04:10.4585567Z   HDRINST usr/include/linux/ccs.h
+2026-12-22T14:04:10.4634434Z   HDRINST usr/include/linux/tls.h
+2026-12-22T14:04:10.4688145Z   HDRINST usr/include/linux/dqblk_xfs.h
+2026-12-22T14:04:10.4744272Z   HDRINST usr/include/linux/ethtool_netlink.h
+2026-12-22T14:04:10.4817661Z   HDRINST usr/include/linux/prctl.h
+2026-12-22T14:04:10.4875446Z   HDRINST usr/include/linux/ntsync.h
+2026-12-22T14:04:10.4924023Z   HDRINST usr/include/linux/major.h
+2026-12-22T14:04:10.4975609Z   HDRINST usr/include/linux/kcmp.h
+2026-12-22T14:04:10.5024734Z   HDRINST usr/include/linux/seg6_iptunnel.h
+2026-12-22T14:04:10.5073865Z   HDRINST usr/include/linux/virtio_net.h
+2026-12-22T14:04:10.5135827Z   HDRINST usr/include/linux/nbd.h
+2026-12-22T14:04:10.5187557Z   HDRINST usr/include/linux/if_pppox.h
+2026-12-22T14:04:10.5241599Z   HDRINST usr/include/linux/psp-dbc.h
+2026-12-22T14:04:10.5293117Z   HDRINST usr/include/linux/fsverity.h
+2026-12-22T14:04:10.5344135Z   HDRINST usr/include/linux/keyctl.h
+2026-12-22T14:04:10.5396625Z   HDRINST usr/include/linux/loop.h
+2026-12-22T14:04:10.5449295Z   HDRINST usr/include/linux/uuid.h
+2026-12-22T14:04:10.5495440Z   HDRINST usr/include/linux/virtio_rng.h
+2026-12-22T14:04:10.5540809Z   HDRINST usr/include/linux/if_addr.h
+2026-12-22T14:04:10.5589544Z   HDRINST usr/include/linux/nfc.h
+2026-12-22T14:04:10.5643176Z   HDRINST usr/include/linux/if_slip.h
+2026-12-22T14:04:10.5688989Z   HDRINST usr/include/linux/stat.h
+2026-12-22T14:04:10.5742963Z   HDRINST usr/include/linux/atm_tcp.h
+2026-12-22T14:04:10.5791835Z   HDRINST usr/include/linux/binfmts.h
+2026-12-22T14:04:10.5840948Z   HDRINST usr/include/linux/aio_abi.h
+2026-12-22T14:04:10.5890867Z   HDRINST usr/include/linux/fb.h
+2026-12-22T14:04:10.5954320Z   HDRINST usr/include/linux/android/binder.h
+2026-12-22T14:04:10.6018185Z   HDRINST usr/include/linux/android/binderfs.h
+2026-12-22T14:04:10.6068559Z   HDRINST usr/include/linux/coff.h
+2026-12-22T14:04:10.6127727Z   HDRINST usr/include/linux/genetlink.h
+2026-12-22T14:04:10.6178078Z   HDRINST usr/include/linux/hid.h
+2026-12-22T14:04:10.6228459Z   HDRINST usr/include/linux/map_to_14segment.h
+2026-12-22T14:04:10.6288539Z   HDRINST usr/include/linux/smiapp.h
+2026-12-22T14:04:10.6337277Z   HDRINST usr/include/linux/jffs2.h
+2026-12-22T14:04:10.6390200Z   HDRINST usr/include/linux/if_cablemodem.h
+2026-12-22T14:04:10.6439229Z   HDRINST usr/include/linux/net.h
+2026-12-22T14:04:10.6490278Z   HDRINST usr/include/linux/matroxfb.h
+2026-12-22T14:04:10.6538763Z   HDRINST usr/include/linux/virtio_pci.h
+2026-12-22T14:04:10.6592509Z   HDRINST usr/include/linux/cyclades.h
+2026-12-22T14:04:10.6640729Z   HDRINST usr/include/linux/virtio_snd.h
+2026-12-22T14:04:10.6697971Z   HDRINST usr/include/linux/tipc.h
+2026-12-22T14:04:10.6754126Z   HDRINST usr/include/linux/close_range.h
+2026-12-22T14:04:10.6803102Z   HDRINST usr/include/linux/pktcdvd.h
+2026-12-22T14:04:10.6854159Z   HDRINST usr/include/linux/firewire-cdev.h
+2026-12-22T14:04:10.6935654Z   HDRINST usr/include/linux/libc-compat.h
+2026-12-22T14:04:10.6988811Z   HDRINST usr/include/linux/amt.h
+2026-12-22T14:04:10.7037877Z   HDRINST usr/include/linux/dcbnl.h
+2026-12-22T14:04:10.7104544Z   HDRINST usr/include/linux/mqueue.h
+2026-12-22T14:04:10.7153064Z   HDRINST usr/include/linux/mii.h
+2026-12-22T14:04:10.7209304Z   HDRINST usr/include/linux/virtio_9p.h
+2026-12-22T14:04:10.7257235Z   HDRINST usr/include/linux/blkpg.h
+2026-12-22T14:04:10.7306221Z   HDRINST usr/include/linux/mdio.h
+2026-12-22T14:04:10.7376275Z   HDRINST usr/include/linux/tps6594_pfsm.h
+2026-12-22T14:04:10.7425142Z   HDRINST usr/include/linux/romfs_fs.h
+2026-12-22T14:04:10.7473974Z   HDRINST usr/include/linux/if_ltalk.h
+2026-12-22T14:04:10.7521329Z   HDRINST usr/include/linux/usbdevice_fs.h
+2026-12-22T14:04:10.7576927Z   HDRINST usr/include/linux/sync_file.h
+2026-12-22T14:04:10.7628381Z   HDRINST usr/include/linux/acrn.h
+2026-12-22T14:04:10.7694124Z   HDRINST usr/include/linux/sunrpc/debug.h
+2026-12-22T14:04:10.7743144Z   HDRINST usr/include/linux/netfilter_arp.h
+2026-12-22T14:04:10.7791377Z   HDRINST usr/include/linux/tcp_metrics.h
+2026-12-22T14:04:10.7841307Z   HDRINST usr/include/linux/if_packet.h
+2026-12-22T14:04:10.7896099Z   HDRINST usr/include/linux/vtpm_proxy.h
+2026-12-22T14:04:10.7944373Z   HDRINST usr/include/linux/virtio_fs.h
+2026-12-22T14:04:10.7991766Z   HDRINST usr/include/linux/openat2.h
+2026-12-22T14:04:10.8042336Z   HDRINST usr/include/linux/cec-funcs.h
+2026-12-22T14:04:10.8147129Z   HDRINST usr/include/linux/virtio_ids.h
+2026-12-22T14:04:10.8197591Z   HDRINST usr/include/linux/auxvec.h
+2026-12-22T14:04:10.8248661Z   HDRINST usr/include/linux/net_tstamp.h
+2026-12-22T14:04:10.8303434Z   HDRINST usr/include/linux/types.h
+2026-12-22T14:04:10.8354909Z   HDRINST usr/include/linux/kfd_ioctl.h
+2026-12-22T14:04:10.8446235Z   HDRINST usr/include/linux/if_link.h
+2026-12-22T14:04:10.8539352Z   HDRINST usr/include/linux/cfm_bridge.h
+2026-12-22T14:04:10.8586994Z   HDRINST usr/include/linux/gpio.h
+2026-12-22T14:04:10.8650082Z   HDRINST usr/include/linux/v4l2-controls.h
+2026-12-22T14:04:10.8805429Z   HDRINST usr/include/linux/timex.h
+2026-12-22T14:04:10.8859608Z   HDRINST usr/include/linux/time.h
+2026-12-22T14:04:10.8909016Z   HDRINST usr/include/linux/coresight-stm.h
+2026-12-22T14:04:10.8957988Z   HDRINST usr/include/linux/vduse.h
+2026-12-22T14:04:10.9017981Z   HDRINST usr/include/linux/rpmsg_types.h
+2026-12-22T14:04:10.9066579Z   HDRINST usr/include/linux/fou.h
+2026-12-22T14:04:10.9115550Z   HDRINST usr/include/linux/ultrasound.h
+2026-12-22T14:04:10.9167636Z   HDRINST usr/include/linux/rtnetlink.h
+2026-12-22T14:04:10.9236177Z   HDRINST usr/include/linux/papr_pdsm.h
+2026-12-22T14:04:10.9289681Z   HDRINST usr/include/linux/bfs_fs.h
+2026-12-22T14:04:10.9339964Z   HDRINST usr/include/linux/rpl_iptunnel.h
+2026-12-22T14:04:10.9388236Z   HDRINST usr/include/linux/kvm.h
+2026-12-22T14:04:10.9479993Z   HDRINST usr/include/linux/dm-ioctl.h
+2026-12-22T14:04:10.9537645Z   HDRINST usr/include/linux/if_vlan.h
+2026-12-22T14:04:10.9586394Z   HDRINST usr/include/linux/apm_bios.h
+2026-12-22T14:04:10.9637732Z   HDRINST usr/include/linux/tipc_netlink.h
+2026-12-22T14:04:10.9692730Z   HDRINST usr/include/linux/media/amlogic/c3-isp-config.h
+2026-12-22T14:04:10.9755452Z   HDRINST usr/include/linux/media/raspberrypi/pisp_common.h
+2026-12-22T14:04:10.9808481Z   HDRINST usr/include/linux/media/raspberrypi/pisp_be_config.h
+2026-12-22T14:04:10.9882242Z   HDRINST usr/include/linux/agpgart.h
+2026-12-22T14:04:10.9931967Z   HDRINST usr/include/linux/oom.h
+2026-12-22T14:04:10.9979180Z   HDRINST usr/include/linux/random.h
+2026-12-22T14:04:11.0028719Z   HDRINST usr/include/linux/fpga-dfl.h
+2026-12-22T14:04:11.0083718Z   HDRINST usr/include/linux/nl80211-vnd-intel.h
+2026-12-22T14:04:11.0139712Z   HDRINST usr/include/linux/ptrace.h
+2026-12-22T14:04:11.0192468Z   HDRINST usr/include/linux/mroute.h
+2026-12-22T14:04:11.0249725Z   HDRINST usr/include/linux/usbip.h
+2026-12-22T14:04:11.0299876Z   HDRINST usr/include/linux/mpls_iptunnel.h
+2026-12-22T14:04:11.0349264Z   HDRINST usr/include/linux/rseq.h
+2026-12-22T14:04:11.0402462Z   HDRINST usr/include/linux/memfd.h
+2026-12-22T14:04:11.0451715Z   HDRINST usr/include/linux/pcitest.h
+2026-12-22T14:04:11.0499536Z   HDRINST usr/include/linux/virtio_pmem.h
+2026-12-22T14:04:11.0547833Z   HDRINST usr/include/linux/ncsi.h
+2026-12-22T14:04:11.0599271Z   HDRINST usr/include/linux/omap3isp.h
+2026-12-22T14:04:11.0667397Z   HDRINST usr/include/linux/media-bus-format.h
+2026-12-22T14:04:11.0722666Z   HDRINST usr/include/linux/fanotify.h
+2026-12-22T14:04:11.0778740Z   HDRINST usr/include/linux/pci_regs.h
+2026-12-22T14:04:11.0882964Z   HDRINST usr/include/linux/nilfs2_ondisk.h
+2026-12-22T14:04:11.0948736Z   HDRINST usr/include/linux/elf-em.h
+2026-12-22T14:04:11.0998895Z   HDRINST usr/include/linux/edd.h
+2026-12-22T14:04:11.1054108Z   HDRINST usr/include/linux/virtio_mmio.h
+2026-12-22T14:04:11.1104584Z   HDRINST usr/include/linux/dlm_device.h
+2026-12-22T14:04:11.1156168Z   HDRINST usr/include/linux/phantom.h
+2026-12-22T14:04:11.1205978Z   HDRINST usr/include/linux/gfs2_ondisk.h
+2026-12-22T14:04:11.1268577Z   HDRINST usr/include/linux/cycx_cfm.h
+2026-12-22T14:04:11.1320650Z   HDRINST usr/include/linux/virtio_vsock.h
+2026-12-22T14:04:11.1371244Z   HDRINST usr/include/linux/hdlcdrv.h
+2026-12-22T14:04:11.1423886Z   HDRINST usr/include/linux/udmabuf.h
+2026-12-22T14:04:11.1473346Z   HDRINST usr/include/linux/rtc.h
+2026-12-22T14:04:11.1527414Z   HDRINST usr/include/linux/hsi/cs-protocol.h
+2026-12-22T14:04:11.1578762Z   HDRINST usr/include/linux/hsi/hsi_char.h
+2026-12-22T14:04:11.1629008Z   HDRINST usr/include/linux/serial_core.h
+2026-12-22T14:04:11.1680946Z   HDRINST usr/include/linux/netfilter_arp/arp_tables.h
+2026-12-22T14:04:11.1734538Z   HDRINST usr/include/linux/netfilter_arp/arpt_mangle.h
+2026-12-22T14:04:11.1781010Z   HDRINST usr/include/linux/arcfb.h
+2026-12-22T14:04:11.1827629Z   HDRINST usr/include/linux/module.h
+2026-12-22T14:04:11.1874340Z   HDRINST usr/include/linux/tcp.h
+2026-12-22T14:04:11.1936571Z   HDRINST usr/include/linux/uio.h
+2026-12-22T14:04:11.1985097Z   HDRINST usr/include/linux/userio.h
+2026-12-22T14:04:11.2033991Z   HDRINST usr/include/linux/ipsec.h
+2026-12-22T14:04:11.2080912Z   HDRINST usr/include/linux/counter.h
+2026-12-22T14:04:11.2132504Z   HDRINST usr/include/linux/if_infiniband.h
+2026-12-22T14:04:11.2179326Z   HDRINST usr/include/linux/devlink.h
+2026-12-22T14:04:11.2244534Z   HDRINST usr/include/misc/pvpanic.h
+2026-12-22T14:04:11.2291717Z   HDRINST usr/include/misc/xilinx_sdfec.h
+2026-12-22T14:04:11.2350903Z   HDRINST usr/include/misc/fastrpc.h
+2026-12-22T14:04:11.2401745Z   HDRINST usr/include/misc/cxl.h
+2026-12-22T14:04:11.2453151Z   HDRINST usr/include/misc/mrvl_cn10k_dpi.h
+2026-12-22T14:04:11.2501128Z   HDRINST usr/include/misc/uacce/uacce.h
+2026-12-22T14:04:11.2548814Z   HDRINST usr/include/misc/uacce/hisi_qm.h
+2026-12-22T14:04:11.2597171Z   HDRINST usr/include/misc/ocxl.h
+2026-12-22T14:04:11.2646917Z   HDRINST usr/include/mtd/mtd-abi.h
+2026-12-22T14:04:11.2703823Z   HDRINST usr/include/mtd/inftl-user.h
+2026-12-22T14:04:11.2752453Z   HDRINST usr/include/mtd/nftl-user.h
+2026-12-22T14:04:11.2800996Z   HDRINST usr/include/mtd/mtd-user.h
+2026-12-22T14:04:11.2849001Z   HDRINST usr/include/mtd/ubi-user.h
+2026-12-22T14:04:11.2908830Z   HDRINST usr/include/rdma/rdma_user_ioctl.h
+2026-12-22T14:04:11.2958535Z   HDRINST usr/include/rdma/mlx5-abi.h
+2026-12-22T14:04:11.3017504Z   HDRINST usr/include/rdma/mlx5_user_ioctl_cmds.h
+2026-12-22T14:04:11.3071708Z   HDRINST usr/include/rdma/siw-abi.h
+2026-12-22T14:04:11.3122649Z   HDRINST usr/include/rdma/mana-abi.h
+2026-12-22T14:04:11.3170067Z   HDRINST usr/include/rdma/rvt-abi.h
+2026-12-22T14:04:11.3220714Z   HDRINST usr/include/rdma/erdma-abi.h
+2026-12-22T14:04:11.3268544Z   HDRINST usr/include/rdma/ocrdma-abi.h
+2026-12-22T14:04:11.3322900Z   HDRINST usr/include/rdma/qedr-abi.h
+2026-12-22T14:04:11.3374471Z   HDRINST usr/include/rdma/rdma_netlink.h
+2026-12-22T14:04:11.3436393Z   HDRINST usr/include/rdma/ib_user_verbs.h
+2026-12-22T14:04:11.3509854Z   HDRINST usr/include/rdma/efa-abi.h
+2026-12-22T14:04:11.3560419Z   HDRINST usr/include/rdma/mlx5_user_ioctl_verbs.h
+2026-12-22T14:04:11.3609692Z   HDRINST usr/include/rdma/mthca-abi.h
+2026-12-22T14:04:11.3660569Z   HDRINST usr/include/rdma/rdma_user_ioctl_cmds.h
+2026-12-22T14:04:11.3709303Z   HDRINST usr/include/rdma/irdma-abi.h
+2026-12-22T14:04:11.3759759Z   HDRINST usr/include/rdma/cxgb4-abi.h
+2026-12-22T14:04:11.3809197Z   HDRINST usr/include/rdma/vmw_pvrdma-abi.h
+2026-12-22T14:04:11.3862928Z   HDRINST usr/include/rdma/rdma_user_cm.h
+2026-12-22T14:04:11.3916691Z   HDRINST usr/include/rdma/hns-abi.h
+2026-12-22T14:04:11.3968283Z   HDRINST usr/include/rdma/rdma_user_rxe.h
+2026-12-22T14:04:11.4021557Z   HDRINST usr/include/rdma/ib_user_mad.h
+2026-12-22T14:04:11.4074832Z   HDRINST usr/include/rdma/hfi/hfi1_user.h
+2026-12-22T14:04:11.4129624Z   HDRINST usr/include/rdma/hfi/hfi1_ioctl.h
+2026-12-22T14:04:11.4181156Z   HDRINST usr/include/rdma/ib_user_ioctl_cmds.h
+2026-12-22T14:04:11.4235774Z   HDRINST usr/include/rdma/ib_user_sa.h
+2026-12-22T14:04:11.4284627Z   HDRINST usr/include/rdma/ib_user_ioctl_verbs.h
+2026-12-22T14:04:11.4338511Z   HDRINST usr/include/rdma/bnxt_re-abi.h
+2026-12-22T14:04:11.4389421Z   HDRINST usr/include/rdma/mlx4-abi.h
+2026-12-22T14:04:11.4440267Z   HDRINST usr/include/regulator/regulator.h
+2026-12-22T14:04:11.4489121Z   HDRINST usr/include/scsi/cxlflash_ioctl.h
+2026-12-22T14:04:11.4545136Z   HDRINST usr/include/scsi/scsi_bsg_mpi3mr.h
+2026-12-22T14:04:11.4606725Z   HDRINST usr/include/scsi/scsi_netlink.h
+2026-12-22T14:04:11.4658241Z   HDRINST usr/include/scsi/fc/fc_fs.h
+2026-12-22T14:04:11.4718976Z   HDRINST usr/include/scsi/fc/fc_ns.h
+2026-12-22T14:04:11.4781624Z   HDRINST usr/include/scsi/fc/fc_gs.h
+2026-12-22T14:04:11.4833734Z   HDRINST usr/include/scsi/fc/fc_els.h
+2026-12-22T14:04:11.4917779Z   HDRINST usr/include/scsi/scsi_bsg_ufs.h
+2026-12-22T14:04:11.4972400Z   HDRINST usr/include/scsi/scsi_netlink_fc.h
+2026-12-22T14:04:11.5022528Z   HDRINST usr/include/scsi/scsi_bsg_fc.h
+2026-12-22T14:04:11.5077145Z   HDRINST usr/include/sound/compress_offload.h
+2026-12-22T14:04:11.5130522Z   HDRINST usr/include/sound/asequencer.h
+2026-12-22T14:04:11.5201154Z   HDRINST usr/include/sound/usb_stream.h
+2026-12-22T14:04:11.5253692Z   HDRINST usr/include/sound/tlv.h
+2026-12-22T14:04:11.5305603Z   HDRINST usr/include/sound/snd_ar_tokens.h
+2026-12-22T14:04:11.5360430Z   HDRINST usr/include/sound/sb16_csp.h
+2026-12-22T14:04:11.5411518Z   HDRINST usr/include/sound/skl-tplg-interface.h
+2026-12-22T14:04:11.5463900Z   HDRINST usr/include/sound/asoc.h
+2026-12-22T14:04:11.5529450Z   HDRINST usr/include/sound/scarlett2.h
+2026-12-22T14:04:11.5578902Z   HDRINST usr/include/sound/asound_fm.h
+2026-12-22T14:04:11.5631906Z   HDRINST usr/include/sound/sof/fw.h
+2026-12-22T14:04:11.5683333Z   HDRINST usr/include/sound/sof/abi.h
+2026-12-22T14:04:11.5734601Z   HDRINST usr/include/sound/sof/header.h
+2026-12-22T14:04:11.5785796Z   HDRINST usr/include/sound/sof/tokens.h
+2026-12-22T14:04:11.5842388Z   HDRINST usr/include/sound/emu10k1.h
+2026-12-22T14:04:11.5906685Z   HDRINST usr/include/sound/sfnt_info.h
+2026-12-22T14:04:11.5959955Z   HDRINST usr/include/sound/intel/avs/tokens.h
+2026-12-22T14:04:11.6010327Z   HDRINST usr/include/sound/hdsp.h
+2026-12-22T14:04:11.6058701Z   HDRINST usr/include/sound/hdspm.h
+2026-12-22T14:04:11.6109572Z   HDRINST usr/include/sound/asound.h
+2026-12-22T14:04:11.6207406Z   HDRINST usr/include/sound/snd_sst_tokens.h
+2026-12-22T14:04:11.6262363Z   HDRINST usr/include/sound/compress_params.h
+2026-12-22T14:04:11.6321605Z   HDRINST usr/include/sound/firewire.h
+2026-12-22T14:04:11.6376559Z   HDRINST usr/include/video/sisfb.h
+2026-12-22T14:04:11.6431189Z   HDRINST usr/include/video/uvesafb.h
+2026-12-22T14:04:11.6480882Z   HDRINST usr/include/video/edid.h
+2026-12-22T14:04:11.6529648Z   HDRINST usr/include/xen/privcmd.h
+2026-12-22T14:04:11.6583517Z   HDRINST usr/include/xen/evtchn.h
+2026-12-22T14:04:11.6634723Z   HDRINST usr/include/xen/gntdev.h
+2026-12-22T14:04:11.6691202Z   HDRINST usr/include/xen/gntalloc.h
+2026-12-22T14:04:11.6740861Z   HDRINST usr/include/linux/version.h
+2026-12-22T14:04:11.6852356Z   HDRINST usr/include/asm/sigcontext.h
+2026-12-22T14:04:11.6910816Z   HDRINST usr/include/asm/param.h
+2026-12-22T14:04:11.6960099Z   HDRINST usr/include/asm/byteorder.h
+2026-12-22T14:04:11.7009704Z   HDRINST usr/include/asm/signal.h
+2026-12-22T14:04:11.7058586Z   HDRINST usr/include/asm/mman.h
+2026-12-22T14:04:11.7108135Z   HDRINST usr/include/asm/bpf_perf_event.h
+2026-12-22T14:04:11.7157436Z   HDRINST usr/include/asm/statfs.h
+2026-12-22T14:04:11.7206149Z   HDRINST usr/include/asm/fcntl.h
+2026-12-22T14:04:11.7255263Z   HDRINST usr/include/asm/hwcap.h
+2026-12-22T14:04:11.7307619Z   HDRINST usr/include/asm/unistd.h
+2026-12-22T14:04:11.7355496Z   HDRINST usr/include/asm/sve_context.h
+2026-12-22T14:04:11.7405911Z   HDRINST usr/include/asm/setup.h
+2026-12-22T14:04:11.7454719Z   HDRINST usr/include/asm/posix_types.h
+2026-12-22T14:04:11.7504963Z   HDRINST usr/include/asm/perf_regs.h
+2026-12-22T14:04:11.7554947Z   HDRINST usr/include/asm/auxvec.h
+2026-12-22T14:04:11.7603674Z   HDRINST usr/include/asm/bitsperlong.h
+2026-12-22T14:04:11.7652131Z   HDRINST usr/include/asm/kvm.h
+2026-12-22T14:04:11.7715399Z   HDRINST usr/include/asm/ptrace.h
+2026-12-22T14:04:11.7772162Z   HDRINST usr/include/asm/ucontext.h
+2026-12-22T14:04:11.7821613Z   HDRINST usr/include/asm/sembuf.h
+2026-12-22T14:04:11.7868064Z   HDRINST usr/include/asm/errno.h
+2026-12-22T14:04:11.7913258Z   HDRINST usr/include/asm/sockios.h
+2026-12-22T14:04:11.7959713Z   HDRINST usr/include/asm/swab.h
+2026-12-22T14:04:11.8005534Z   HDRINST usr/include/asm/unistd_64.h
+2026-12-22T14:04:11.8059993Z   HDRINST usr/include/asm/socket.h
+2026-12-22T14:04:11.8104799Z   HDRINST usr/include/asm/ipcbuf.h
+2026-12-22T14:04:11.8149957Z   HDRINST usr/include/asm/ioctl.h
+2026-12-22T14:04:11.8194362Z   HDRINST usr/include/asm/termbits.h
+2026-12-22T14:04:11.8239397Z   HDRINST usr/include/asm/termios.h
+2026-12-22T14:04:11.8283003Z   HDRINST usr/include/asm/ioctls.h
+2026-12-22T14:04:11.8329157Z   HDRINST usr/include/asm/siginfo.h
+2026-12-22T14:04:11.8374525Z   HDRINST usr/include/asm/poll.h
+2026-12-22T14:04:11.8419402Z   HDRINST usr/include/asm/resource.h
+2026-12-22T14:04:11.8464264Z   HDRINST usr/include/asm/kvm_para.h
+2026-12-22T14:04:11.8508737Z   HDRINST usr/include/asm/msgbuf.h
+2026-12-22T14:04:11.8553655Z   HDRINST usr/include/asm/stat.h
+2026-12-22T14:04:11.8598594Z   HDRINST usr/include/asm/types.h
+2026-12-22T14:04:11.8644690Z   HDRINST usr/include/asm/shmbuf.h
+2026-12-22T14:04:11.8825592Z   DESCEND bpf/resolve_btfids
+2026-12-22T14:04:12.0886157Z   MKDIR     /home/runner/l612/tools/bpf/resolve_btfids/libbpf/
+2026-12-22T14:04:12.1294528Z   GEN     /home/runner/l612/tools/bpf/resolve_btfids/libbpf/bpf_helper_defs.h
+2026-12-22T14:04:12.2367223Z   CC      /home/runner/l612/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf.o
+2026-12-22T14:04:12.3002847Z libbpf.c:46:10: fatal error: libelf.h: No such file or directory
+2026-12-22T14:04:12.3003327Z    46 | #include <libelf.h>
+2026-12-22T14:04:12.3003604Z       |          ^~~~~~~~~~
+2026-12-22T14:04:12.3003864Z compilation terminated.
+2026-12-22T14:04:12.3019331Z make[5]: *** [/home/runner/l612/tools/build/Makefile.build:106: /home/runner/l612/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf.o] Error 1
+2026-12-22T14:04:12.3020495Z make[4]: *** [Makefile:165: /home/runner/l612/tools/bpf/resolve_btfids/libbpf/staticobjs/libbpf-in.o] Error 2
+2026-12-22T14:04:12.3023832Z make[3]: *** [Makefile:63: /home/runner/l612/tools/bpf/resolve_btfids//libbpf/libbpf.a] Error 2
+2026-12-22T14:04:12.3026330Z make[2]: *** [Makefile:76: bpf/resolve_btfids] Error 2
+2026-12-22T14:04:12.3028106Z make[1]: *** [/home/runner/l612/Makefile:1417: tools/bpf/resolve_btfids] Error 2
+2026-12-22T14:04:12.3030047Z make: *** [Makefile:224: __sub-make] Error 2
+2026-12-22T14:04:12.3044629Z ##[error]Process completed with exit code 2.
+2026-12-22T14:04:12.3160518Z Post job cleanup.
+2026-12-22T14:04:12.3770773Z [command]/usr/bin/git version
+2026-12-22T14:04:12.3804352Z git version 2.56.1
+2026-12-22T14:04:12.3839676Z Temporarily overriding HOME='/home/runner/work/_temp/01c0dad8-6d10-43ba-ab4b-91cff4ed14c9' before making global git config changes
+2026-12-22T14:04:12.3840396Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-22T14:04:12.3844621Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/b860-8189fs-ci/b860-8189fs-ci
+2026-12-22T14:04:12.3876410Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-22T14:04:12.3903349Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-22T14:04:12.4104201Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-22T14:04:12.4121144Z http.https://github.com/.extraheader
+2026-12-22T14:04:12.4135964Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-22T14:04:12.4182256Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-22T14:04:12.4385994Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-22T14:04:12.4421283Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-22T14:04:12.4728423Z Cleaning up orphan processes
+2026-12-22T14:04:12.5077290Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

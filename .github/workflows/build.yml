@@ -12,7 +12,7 @@ jobs:
       - name: Install toolchain
         run: |
           sudo apt-get update
-          sudo apt-get install -y gcc-aarch64-linux-gnu bc flex bison libssl-dev dwarves cpio kmod
+          sudo apt-get install -y gcc-aarch64-linux-gnu bc flex bison libssl-dev dwarves cpio kmod libelf-dev
       - name: Clone kernel source
         run: git clone --depth 1 https://github.com/unifreq/linux-6.12.y.git ~/l612
       - name: Prepare kernel
