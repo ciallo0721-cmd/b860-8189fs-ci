@@ -1,0 +1,41 @@
+name: Build 8189fs for 6.12.120-ophub
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-aarch64-linux-gnu bc flex bison libssl-dev dwarves cpio kmod
+      - name: Clone kernel source
+        run: git clone --depth 1 https://github.com/unifreq/linux-6.12.y.git ~/l612
+      - name: Prepare kernel
+        run: |
+          cd ~/l612
+          cp $GITHUB_WORKSPACE/config-6.12.120-ophub .config
+          sed -i 's/^SUBLEVEL = .*/SUBLEVEL = 120/;s/^EXTRAVERSION =.*/EXTRAVERSION =/' Makefile
+          sed -i 's/^CONFIG_LOCALVERSION=.*/CONFIG_LOCALVERSION="-ophub"/' .config
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- olddefconfig
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- modules_prepare
+      - name: Build 8189fs
+        run: |
+          git clone --depth 1 https://github.com/YsLtr/b860av21-wifi.git ~/wifi
+          cd ~/wifi
+          sed -i 's/^CONFIG_PLATFORM_I386_PC = y/CONFIG_PLATFORM_I386_PC = n/' Makefile || true
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- KSRC=~/l612 modules
+          modinfo -F vermagic 8189fs.ko || true
+          mkdir -p out
+          cp 8189fs.ko out/8189fs-6.12.120-ophub.ko
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v6.12.120
+          name: 8189fs for 6.12.120-ophub
+          files: ~/wifi/out/*.ko
+          fail_on_unmatched_files: true
