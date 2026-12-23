@@ -21,6 +21,9 @@ jobs:
           cp $GITHUB_WORKSPACE/config-6.12.120-ophub .config
           sed -i 's/^SUBLEVEL = .*/SUBLEVEL = 120/;s/^EXTRAVERSION =.*/EXTRAVERSION =/' Makefile
           sed -i 's/^CONFIG_LOCALVERSION=.*/CONFIG_LOCALVERSION="-ophub"/' .config
+          # 保持 git 树干净, 否则 setlocalversion 会给 vermagic 多加一个 '+' 导致与盒子内核不匹配
+          git config user.email ci@local && git config user.name ci
+          git add -A && git commit -m "local 6.12.120-ophub"
           make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- olddefconfig
           make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j$(nproc) vmlinux
           # vmlinux 不产出 Module.symvers; 必须完整编一次 in-tree modules 才有符号表给外部模块 modpost
