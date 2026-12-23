@@ -28,7 +28,8 @@ jobs:
           git clone --depth 1 https://github.com/YsLtr/b860av21-wifi.git ~/wifi
           cd ~/wifi
           sed -i 's/^CONFIG_PLATFORM_I386_PC = y/CONFIG_PLATFORM_I386_PC = n/' Makefile || true
-          git apply --whitespace=nowarn $GITHUB_WORKSPACE/0001-cfg80211-set-monitor-channel-signature.patch || echo "patch 跳过"
+          sed -i '0,/KERNEL_VERSION(6, 13, 0)/s//KERNEL_VERSION(6, 12, 0)/' os_dep/linux/ioctl_cfg80211.c
+          grep -n "KERNEL_VERSION(6, 1[23], 0)" os_dep/linux/ioctl_cfg80211.c | head -3
           make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- KSRC=~/l612 modules
           modinfo -F vermagic 8189fs.ko
           mkdir -p out

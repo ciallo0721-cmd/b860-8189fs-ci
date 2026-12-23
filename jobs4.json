@@ -1,0 +1,105 @@
+{
+  "total_count": 1,
+  "jobs": [
+    {
+      "id": 158529785595,
+      "run_id": 51316847736,
+      "workflow_name": "Build 8189fs for 6.12.120-ophub",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/ciallo0721-cmd/b860-8189fs-ci/actions/runs/51316847736",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWdZUX88AAAAk6RyO-w",
+      "head_sha": "b7183d4fff6f9eb14ca129d8e192b73b2ed216e6",
+      "url": "https://api.github.com/repos/ciallo0721-cmd/b860-8189fs-ci/actions/jobs/158529785595",
+      "html_url": "https://github.com/ciallo0721-cmd/b860-8189fs-ci/actions/runs/51316847736/job/158529785595",
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-12-23T11:06:43Z",
+      "started_at": "2026-12-23T11:06:49Z",
+      "completed_at": "2026-12-23T11:16:26Z",
+      "name": "build",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-23T11:06:50Z",
+          "completed_at": "2026-12-23T11:06:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-23T11:06:51Z",
+          "completed_at": "2026-12-23T11:06:52Z"
+        },
+        {
+          "name": "Install toolchain",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-23T11:06:52Z",
+          "completed_at": "2026-12-23T11:13:47Z"
+        },
+        {
+          "name": "Clone kernel source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-23T11:13:47Z",
+          "completed_at": "2026-12-23T11:14:33Z"
+        },
+        {
+          "name": "Prepare kernel",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-23T11:14:33Z",
+          "completed_at": "2026-12-23T11:15:16Z"
+        },
+        {
+          "name": "Build 8189fs",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-23T11:15:16Z",
+          "completed_at": "2026-12-23T11:16:23Z"
+        },
+        {
+          "name": "Release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-23T11:16:23Z",
+          "completed_at": "2026-12-23T11:16:23Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-23T11:16:23Z",
+          "completed_at": "2026-12-23T11:16:23Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-23T11:16:23Z",
+          "completed_at": "2026-12-23T11:16:24Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/ciallo0721-cmd/b860-8189fs-ci/check-runs/158529785595",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "runner_id": 1000005121,
+      "runner_name": "GitHub Actions 1000005121",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
