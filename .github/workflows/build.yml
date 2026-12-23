@@ -23,6 +23,9 @@ jobs:
           sed -i 's/^CONFIG_LOCALVERSION=.*/CONFIG_LOCALVERSION="-ophub"/' .config
           make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- olddefconfig
           make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j$(nproc) vmlinux
+          # vmlinux 不产出 Module.symvers; 必须完整编一次 in-tree modules 才有符号表给外部模块 modpost
+          make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j$(nproc) modules
+          test -s Module.symvers && wc -l Module.symvers
       - name: Build 8189fs
         run: |
           git clone --depth 1 https://github.com/gustiarto/rtl8189fs-armbian.git ~/wifi
